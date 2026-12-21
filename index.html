@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCData · Donanım ve disk sağlığı</title>
+<meta name="description" content="İşlemci, ekran kartı, bellek, anakart ve disklerin: bilgileri, canlı sıcaklıkları ve sağlığı tek pencerede. Ücretsiz, kurulumsuz, tek dosya; Windows için.">
+<meta name="theme-color" content="#0a1017">
+<link rel="icon" href="img/simge-32.png" sizes="32x32">
+<link rel="icon" href="img/simge-64.png" sizes="64x64">
+<link rel="apple-touch-icon" href="img/simge-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PCData">
+<meta property="og:title" content="PCData · Donanım ve disk sağlığı">
+<meta property="og:description" content="Bilgisayarının donanımı, canlı sıcaklıkları ve disklerinin sağlığı tek pencerede. Ücretsiz, kurulumsuz; Windows için.">
+<meta property="og:url" content="https://whosaidreal.github.io/pcdata-app/">
+<meta property="og:image" content="https://whosaidreal.github.io/pcdata-app/img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="./"><img src="img/simge-64.png" alt="" width="36" height="36"><span>PCData</span></a>
+    <nav aria-label="Ana menü">
+      <a class="genis" href="#ozellikler">Özellikler</a>
+      <a href="destek.html">Destek</a>
+      <a class="indir-kisa" href="indir.html">İndir</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="giris">
+  <div class="kap">
+    <div>
+      <span class="etiket">Ücretsiz · <span lang="en">Windows</span> · Kurulumsuz</span>
+      <h1>Bilgisayarın, <em>tek bakışta</em></h1>
+      <p class="alt">İşlemci, ekran kartı, bellek, anakart ve disklerin: bilgileri, canlı sıcaklıkları ve sağlığı tek
+        pencerede. Disklerin kötüye giderse önceden haber verir; tek tıkla bütün bilgisayarın raporunu çıkarır.</p>
+      <div class="dugmeler">
+        <a class="dugme" href="indir.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Ücretsiz indir</a>
+        <a class="dugme ikincil" href="#ozellikler">Neler gösterir?</a>
+      </div>
+      <ul class="guven">
+        <li>Tek dosya, kurulum yok</li>
+        <li>İnternete bağlanmaz</li>
+        <li>Hiçbir ayarı değiştirmez</li>
+      </ul>
+    </div>
+    <div class="vitrin">
+      <img class="pc" src="img/pc-ozet.webp" width="1440" height="860" fetchpriority="high"
+           alt="PCData'nın Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart ve dört diskin sağlık halkaları">
+    </div>
+  </div>
+</section>
+
+<section class="bolum koyu" id="ozellikler">
+  <div class="kap">
+    <div class="bolum-baslik">
+      <h2>Neler gösterir?</h2>
+      <p>Birkaç programa dağılmış bilgiler, sade Türkçeyle tek yerde.</p>
+      <div class="cizgi"></div>
+    </div>
+    <div class="izgara">
+      <article class="kart">
+        <img src="img/kart-islemci.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="İşlemci sayfası: yük göstergesi, anlık hız, sıcaklık ve voltaj, canlı yük ve sıcaklık grafikleri, çekirdek sıcaklıkları">
+        <div class="metin"><span class="tur">İşlemci</span><h3>Çekirdek çekirdek</h3>
+          <p>Son 90 saniyenin yükü ve sıcaklığı canlı grafikte; her çekirdeğin sıcaklığı ve hızı renkli bir ısı
+            haritasında. Voltaj, güç, Turbo sınırları (PL1/PL2), önbellekler ve komut setleri.</p></div>
+      </article>
+      <article class="kart">
+        <img src="img/kart-ekran.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="Ekran kartı sayfası: yük, bellek, hız ve güç kutuları, canlı yük ve sıcaklık grafikleri">
+        <div class="metin"><span class="tur">Ekran kartı</span><h3>Kartın iç yüzü</h3>
+          <p>Model, kart üreticisi, mimari ve bellek. NVIDIA kartlarda sıcaklık, saat hızları, çekilen güç ve sınırı,
+            fan, P-State ve kartı neyin yavaşlattığı; diğer kartlarda Windows'un sayaçları.</p></div>
+      </article>
+      <article class="kart">
+        <img src="img/kart-bellek.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="Bellek sayfası: dört dolu yuvanın şeması ve her modülün üreticisi, hızı, XMP profili">
+        <div class="metin"><span class="tur">Bellek</span><h3>Hangi yuvada ne var?</h3>
+          <p>Anakarttaki bellek yuvalarının şeması; her modülün üreticisi, parça numarası, fabrika ve XMP hızı. Anakartın
+            ve işlemcinin hız sınırını bilir, yersiz "XMP'yi aç" uyarısı vermez.</p></div>
+      </article>
+      <article class="kart">
+        <img src="img/kart-disk.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="Depolama sayfası: yüzde 96 kalan ömür halkası, sıcaklık, çalışma süresi ve S.M.A.R.T. tablosu">
+        <div class="metin"><span class="tur">Depolama</span><h3>Disklerin sağlığı</h3>
+          <p>S.M.A.R.T. değerleri Türkçe adlarıyla; sağlık ve performans puanı, tahmini kalan ömür, SSD'lerde yazılan
+            toplam veri. Sağlık kararı CrystalDiskInfo'nun kurallarıyla verilir.</p></div>
+      </article>
+      <article class="kart">
+        <img src="img/kart-gecmis.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="Örnek verilerle disk geçmişi: artan yeniden atanmış kesimler için uyarı ve sıcaklığın günler içindeki grafiği">
+        <div class="metin"><span class="tur">Geçmiş</span><h3>Kötüye gidişi erken gör</h3>
+          <p>Her diskin sıcaklığı, sağlığı, yeniden atanan kesimleri ve yazılan veri zaman içinde kaydedilir. Bir değer
+            kötüleşirse açık bir uyarı çıkar; yedeğini vaktinde alırsın.</p></div>
+      </article>
+      <article class="kart">
+        <img src="img/kart-rapor.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="Rapor sayfası: hata, uyarı ve bilgi sayıları, teşhis özeti ve öneriler">
+        <div class="metin"><span class="tur">Rapor</span><h3>Tek tıkla tam rapor</h3>
+          <p>Bütün bilgisayarın donanım ve sağlık raporu: bulunan sorunlar ve ne yapman gerektiği. <code>.txt</code>
+            olarak kaydet ya da kopyala; yardım isterken tek seferde her şeyi anlatır.</p></div>
+      </article>
+    </div>
+    <p class="dipnot"><b>Ayrıca:</b> anakart, yonga seti, BIOS, Güvenli Önyükleme ve ekran kartının PCIe bağlantı hızı;
+      başlık çubuğunda canlı sıcaklık hapları; herhangi bir satıra tıklayınca değeri kopyalama; pencere açmadan rapor
+      (<code>PCData.exe --rapor rapor.txt</code>). Kısayollar: F5 yenile, Ctrl+S raporu kaydet.</p>
+  </div>
+</section>
+
+<section class="bolum">
+  <div class="kap">
+    <div class="bolum-baslik">
+      <h2>Üç görünüm</h2>
+      <p>⋯ menüsünden seçilir, bir sonraki açılışta da hatırlanır.</p>
+      <div class="cizgi"></div>
+    </div>
+    <div class="temalar">
+      <figure class="tema">
+        <img src="img/tema-gece.webp" width="960" height="600" loading="lazy" decoding="async"
+             alt="Gece Mavisi teması: lacivert zemin, camgöbeği ve altın vurgular">
+        <figcaption><b>Gece Mavisi</b>Derin lacivert, camgöbeği ve altın.</figcaption>
+      </figure>
+      <figure class="tema">
+        <img src="img/tema-karbon.webp" width="960" height="600" loading="lazy" decoding="async"
+             alt="Karbon Koyu teması: antrasit zemin, kehribar vurgular">
+        <figcaption><b>Karbon Koyu</b>Mat antrasit, sıcak kehribar.</figcaption>
+      </figure>
+      <figure class="tema">
+        <img src="img/tema-acik.webp" width="960" height="600" loading="lazy" decoding="async"
+             alt="Açık Tema: beyaz zemin, mavi vurgular">
+        <figcaption><b>Açık Tema</b>Ferah beyaz, yüksek kontrast.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="bolum koyu">
+  <div class="kap">
+    <div class="bolum-baslik">
+      <h2>Yalnızca okur</h2>
+      <div class="cizgi"></div>
+    </div>
+    <div class="ilkeler">
+      <div class="ilke">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+        <h3>Hiçbir şeyi değiştirmez</h3>
+        <p>Donanımın, BIOS'un ve disklerin ayarlarına dokunmaz; hız aşırtmaz, fan ayarlamaz. Yalnızca okur ve gösterir.</p>
+      </div>
+      <div class="ilke">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        <h3>İnternete bağlanmaz</h3>
+        <p>Hesap, reklam ya da veri toplama yoktur. Bilgilerin bilgisayarından çıkmaz. <a href="gizlilik.html">Gizlilik</a></p>
+      </div>
+      <div class="ilke">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 7h4"/><path d="M10 11h4"/></svg>
+        <h3>Tek dosya</h3>
+        <p>Kurulum yok. USB belleğe kopyala, yardım ettiğin bilgisayarda çift tıkla aç; iş bitince sil.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bolum">
+  <div class="kap">
+    <div class="surucu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/><path d="M12 15.5v-5"/></svg>
+      <div>
+        <h3>İşlemci sıcaklığı için: PawnIO</h3>
+        <p>Bilgilerin çoğu hemen görünür. İşlemci sıcaklığı, voltajı ve gücü, belleğin canlı zamanlamaları ve yonga seti
+          sıcaklığı ise donanımdan okunur; bunun için PCData'nın yönetici olarak açılması ve
+          <a href="https://pawnio.eu">PawnIO</a>'nun bir kez kurulması gerekir. PawnIO, Microsoft imzalı, açık kaynaklı
+          bir sürücüdür; Güvenli Önyükleme açıkken de çalışır.</p>
+        <p class="soluk">Kurulu değilse PCData yine çalışır; yalnızca bu değerlerin yerinde ne gerektiği yazar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cagri">
+  <h2>Hemen bak</h2>
+  <p>Ücretsiz; indir ve çift tıkla. Bir sorun olursa <a href="destek.html">Destek</a> sayfasına bak.</p>
+  <a class="dugme" href="indir.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>İndirme sayfasına git</a>
+</section>
+
+<section class="ingilizce" lang="en">
+  <div class="kap">
+    <h2>In English</h2>
+    <p>PCData is a free hardware and disk-health monitor for Windows. It shows your processor, graphics card, memory,
+      motherboard and drives in one window, with live temperatures and 90-second graphs, a per-core heat map, a memory
+      slot map with XMP profiles, S.M.A.R.T. health and estimated lifetime for every drive, a health history that warns
+      you when a drive gets worse, and a one-click full report with suggestions. It is a single portable file: no
+      installation, no internet connection, no data collection, and it never changes any setting. CPU temperature and
+      live memory timings need administrator rights and the Microsoft-signed, open-source
+      <a href="https://pawnio.eu">PawnIO</a> driver. The interface is in Turkish.</p>
+    <p><a href="indir.html">Download</a> · <a href="destek.html#en">Support</a> · <a href="gizlilik.html#en">Privacy policy</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="alt-bilgi">
+  <div class="kap">
+    <div>
+      <a class="marka" href="./"><img src="img/simge-64.png" alt="" width="36" height="36"><span>PCData</span></a>
+      <p class="tanim">Donanım, sensör ve disk sağlığı tek pencerede. Windows için ücretsiz.</p>
+    </div>
+    <div>
+      <h3>Sayfalar</h3>
+      <ul>
+        <li><a href="indir.html">İndir</a></li>
+        <li><a href="destek.html">Destek</a></li>
+        <li><a href="gizlilik.html">Gizlilik</a></li>
+        <li><a href="https://github.com/whosaidreal/pcdata-app/releases">Bütün sürümler</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Bağlantılar</h3>
+      <ul>
+        <li><a href="https://pawnio.eu">PawnIO</a></li>
+        <li><a href="https://github.com/whosaidreal/pcdata-app/issues">Hata bildir</a></li>
+        <li><a href="https://github.com/whosaidreal/pcdata-app/blob/main/THIRD_PARTY_NOTICES.txt">Açık kaynak lisansları</a></li>
+      </ul>
+    </div>
+    <p class="yasal">© 2026 advocado</p>
+  </div>
+</footer>
+</body>
+</html>

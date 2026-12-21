@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destek · PCData</title>
+<meta name="description" content="PCData için açılış, yönetici izni, PawnIO ile işlemci sıcaklığı, disk sağlığı ve sık sorulanlar.">
+<meta name="theme-color" content="#0a1017">
+<link rel="icon" href="img/simge-32.png" sizes="32x32">
+<link rel="icon" href="img/simge-64.png" sizes="64x64">
+<link rel="apple-touch-icon" href="img/simge-180.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="./"><img src="img/simge-64.png" alt="" width="36" height="36"><span>PCData</span></a>
+    <nav aria-label="Ana menü">
+      <a class="genis" href="./#ozellikler">Özellikler</a>
+      <a href="destek.html" aria-current="page">Destek</a>
+      <a class="indir-kisa" href="indir.html">İndir</a>
+    </nav>
+  </div>
+</header>
+
+<main class="kap yazi-sayfasi">
+  <h1>Destek</h1>
+  <p class="soluk"><a href="#en">English</a></p>
+  <p>PCData, Windows için bir donanım, sensör ve disk sağlığı izleyicisidir: işlemci, ekran kartı, bellek, anakart ve
+    disklerin bilgilerini, canlı sıcaklıklarını ve sağlığını tek pencerede gösterir.</p>
+
+  <div class="iletisim" id="iletisim">
+    <p><b>Soru, öneri ya da hata bildirimi için:</b> <a href="mailto:whosaidreal@gmail.com">whosaidreal@gmail.com</a>.
+      İstersen <a href="https://github.com/whosaidreal/pcdata-app/issues">GitHub'da</a> da yazabilirsin. Hata bildirirken
+      Rapor sayfasındaki <b>.txt olarak kaydet</b> ile aldığın raporu eklemen en hızlı yoldur; içinde bilgisayarının adı
+      ve disklerin seri numaraları da olduğunu unutma.</p>
+  </div>
+
+  <h2>Sık sorulanlar</h2>
+
+  <details>
+    <summary>Nasıl kurarım?</summary>
+    <p>Kurulum yok. <a href="indir.html">İndirme sayfasından</a> <b>PCData.exe</b>'yi indir ve çift tıkla. Dosyayı istediğin
+      klasöre ya da bir USB belleğe koyabilirsin; nerede olursa orada çalışır. Windows 10 ya da 11 (64 bit) yeterli;
+      gereken .NET Framework Windows'la birlikte gelir.</p>
+  </details>
+  <details>
+    <summary>Windows "Windows kişisel bilgisayarınızı korudu" diyor</summary>
+    <p>PCData kod imzalı değil; Windows tanımadığı programlarda bu uyarıyı gösterir. Önce <b>Ek bilgi</b>'yi, sonra
+      <b>Yine de çalıştır</b>'ı seç. Her sürümün SHA-256 özeti
+      <a href="https://github.com/whosaidreal/pcdata-app/releases">sürüm notunda</a> yazar.</p>
+  </details>
+  <details>
+    <summary>Neden yönetici izni istiyor?</summary>
+    <p>Disklerin S.M.A.R.T. eşik değerleri, işlemci sıcaklığı ve belleğin canlı zamanlamaları ancak yönetici izniyle
+      okunabilir. Bu yüzden yönetici hesabında Windows açılışta izin sorar. PCData bu izinle de yalnızca okur; hiçbir
+      ayarı değiştirmez. Standart kullanıcı hesabında izin sorulmadan açılır, birkaç değer eksik kalır. Sonradan izin
+      vermek için ilgili sayfadaki <b>Yönetici olarak aç</b> düğmesini kullanabilirsin.</p>
+  </details>
+  <details>
+    <summary>İşlemci sıcaklığı, voltajı ya da bellek zamanlamaları görünmüyor</summary>
+    <ol>
+      <li><a href="https://pawnio.eu">pawnio.eu</a> adresinden PawnIO'yu bir kez kur. Microsoft imzalı, açık kaynaklı bir
+        sürücüdür; test kipi gerektirmez, Güvenli Önyükleme açıkken de çalışır.</li>
+      <li>PCData'yı yönetici olarak aç (ya da sayfadaki <b>Yönetici olarak aç</b> düğmesine bas).</li>
+    </ol>
+    <p>İşlemci sıcaklığı Intel işlemcilerde ve AMD Ryzen (Zen) işlemcilerde okunur. Canlı bellek zamanlamaları ve yonga
+      seti sıcaklığı Intel platformlarda okunur. PawnIO kurulu değilse PCData yine çalışır; ilgili yerde ne gerektiği
+      yazar.</p>
+  </details>
+  <details>
+    <summary>Ekran kartının bazı bilgileri eksik</summary>
+    <p>NVIDIA kartlarda saat hızları, güç, P-State, fan ve kısıtlama nedeni, NVIDIA sürücüsüyle gelen
+      <code>nvidia-smi</code> aracından okunur; sürücü kurulu olmalı. Diğer kartlarda yük ve bellek Windows'un kendi
+      sayaçlarından gelir, bu yüzden daha az ayrıntı görünür.</p>
+  </details>
+  <details>
+    <summary>Bir disk "Dikkat" ya da "Kötü" diyor; ne yapmalıyım?</summary>
+    <p>Önce o diskteki önemli dosyalarını yedekle. Ayrıntılar sekmesinde hangi değerin neden uyarı verdiğini, Geçmiş
+      sekmesinde değerin zamanla kötüleşip kötüleşmediğini görürsün. Yeniden atanan ya da bekleyen kesimler artıyorsa
+      disk yakında bozulabilir; değiştirmeyi düşün. Sıcaklık uyarısında diskin havalandırmasına bak.</p>
+  </details>
+  <details>
+    <summary>Disk geçmişi nerede saklanır?</summary>
+    <p>PCData açıkken her disk için saatte en fazla bir kayıt, bilgisayarında
+      <code>%LOCALAPPDATA%\PCData\gecmis</code> klasörüne yazılır. Geçmişi silmek istersen bu klasörü silmen yeter. Seçtiğin
+      görünüm teması da <code>%LOCALAPPDATA%\PCData\ayar.txt</code> dosyasında durur.</p>
+  </details>
+  <details>
+    <summary>Rapor nasıl alınır?</summary>
+    <p>Rapor sayfasında ya da Özet sayfasındaki <b>Tam Rapor Al</b> ile. <b>.txt olarak kaydet</b> (Ctrl+S) dosyaya yazar,
+      <b>Panoya kopyala</b> (Ctrl+Shift+C) bir mesaja yapıştırmaya hazırlar. Pencere açmadan da alabilirsin:</p>
+    <p><code>PCData.exe --rapor rapor.txt</code></p>
+  </details>
+  <details>
+    <summary>Görünüm temasını nasıl değiştiririm?</summary>
+    <p>Başlık çubuğundaki <b>⋯</b> menüsünden <b>Görünüm teması</b>'nı seç: Gece Mavisi, Karbon Koyu ya da Açık Tema.
+      Seçimin hatırlanır.</p>
+  </details>
+  <details>
+    <summary>Nasıl güncellerim, nasıl kaldırırım?</summary>
+    <p>Yeni sürüm çıkınca <a href="indir.html">indirme sayfasından</a> indirip eski dosyanın yerine koyman yeterli; disk
+      geçmişin ve tema seçimin korunur. Kaldırmak için <b>PCData.exe</b>'yi sil; geçmişi de silmek istersen
+      <code>%LOCALAPPDATA%\PCData</code> klasörünü sil.</p>
+  </details>
+
+  <hr>
+
+  <section id="en" lang="en">
+    <h1>Support</h1>
+    <p>PCData is a hardware, sensor and disk-health monitor for Windows. It shows your processor, graphics card, memory,
+      motherboard and drives, with live temperatures and health, in one window. The interface is in Turkish.</p>
+
+    <div class="iletisim">
+      <p><b>Questions, suggestions or bug reports:</b> <a href="mailto:whosaidreal@gmail.com">whosaidreal@gmail.com</a>.
+        You can also post <a href="https://github.com/whosaidreal/pcdata-app/issues">on GitHub</a>. Attaching the report
+        from the Report page (<b>.txt olarak kaydet</b>) helps most; note that it includes your computer's name and your
+        drives' serial numbers.</p>
+    </div>
+
+    <h2>Frequently asked</h2>
+
+    <details>
+      <summary>How do I install it?</summary>
+      <p>There is nothing to install. Download <b>PCData.exe</b> from the <a href="indir.html">download page</a> and
+        double-click it. It runs from any folder or a USB stick. Windows 10 or 11 (64-bit) is enough; the .NET Framework it
+        needs comes with Windows.</p>
+    </details>
+    <details>
+      <summary>Windows says "Windows protected your PC"</summary>
+      <p>PCData is not code-signed, so Windows shows this warning for a program it does not know. Choose <b>More info</b>,
+        then <b>Run anyway</b>. Each release lists the SHA-256 of its file in its
+        <a href="https://github.com/whosaidreal/pcdata-app/releases">release notes</a>.</p>
+    </details>
+    <details>
+      <summary>Why does it ask for administrator rights?</summary>
+      <p>S.M.A.R.T. thresholds, CPU temperature and live memory timings can only be read with administrator rights, so on
+        an administrator account Windows asks when PCData starts. Even then PCData only reads; it changes no setting. On a
+        standard account it opens without asking and a few values stay empty.</p>
+    </details>
+    <details>
+      <summary>CPU temperature, voltage or memory timings are missing</summary>
+      <p>Install <a href="https://pawnio.eu">PawnIO</a> once (a Microsoft-signed, open-source driver that works with
+        Secure Boot on and needs no test mode), then open PCData as administrator. CPU temperature is read on Intel and AMD
+        Ryzen (Zen) processors; live memory timings and chipset temperature on Intel platforms.</p>
+    </details>
+    <details>
+      <summary>Where is the disk history kept?</summary>
+      <p>While PCData is open it saves at most one record an hour for each drive in
+        <code>%LOCALAPPDATA%\PCData\gecmis</code> on your computer. Delete that folder to clear it. To uninstall PCData,
+        delete <b>PCData.exe</b> and, if you like, the <code>%LOCALAPPDATA%\PCData</code> folder.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="alt-bilgi">
+  <div class="kap">
+    <div>
+      <a class="marka" href="./"><img src="img/simge-64.png" alt="" width="36" height="36"><span>PCData</span></a>
+      <p class="tanim">Donanım, sensör ve disk sağlığı tek pencerede. Windows için ücretsiz.</p>
+    </div>
+    <div>
+      <h3>Sayfalar</h3>
+      <ul>
+        <li><a href="./">Ana sayfa</a></li>
+        <li><a href="indir.html">İndir</a></li>
+        <li><a href="gizlilik.html">Gizlilik</a></li>
+        <li><a href="https://github.com/whosaidreal/pcdata-app/releases">Bütün sürümler</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Bağlantılar</h3>
+      <ul>
+        <li><a href="https://pawnio.eu">PawnIO</a></li>
+        <li><a href="https://github.com/whosaidreal/pcdata-app/issues">Hata bildir</a></li>
+        <li><a href="https://github.com/whosaidreal/pcdata-app/blob/main/THIRD_PARTY_NOTICES.txt">Açık kaynak lisansları</a></li>
+      </ul>
+    </div>
+    <p class="yasal">© 2026 advocado</p>
+  </div>
+</footer>
+</body>
+</html>
