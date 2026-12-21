@@ -44,7 +44,7 @@
   <div class="kap">
     <img src="img/simge-180.png" width="88" height="88" alt="">
     <h1>PCData'yı indir</h1>
-    <p>Ücretsiz · Sürüm <span data-surum>2.0.1</span> · <span data-tarih>21 Aralık 2026</span></p>
+    <p>Ücretsiz · Sürüm <span data-surum>2.1.0</span> · <span data-tarih>22 Aralık 2026</span></p>
   </div>
 </section>
 
@@ -62,12 +62,13 @@
         </div>
         <a class="dugme" href="https://github.com/whosaidreal/pcdata-app/releases/latest/download/PCData.exe">
           <span class="ust-satir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>İndir</span>
-          <small>PCData.exe · tek dosya · <span data-boyut="PCData.exe">1 MB</span></small>
+          <small>PCData.exe · tek dosya · <span data-boyut="PCData.exe">3,9 MB</span></small>
         </a>
         <ul class="secenekler">
-          <li><span class="ad">Kurulum yok<small>Çift tıkla açılır; USB bellekten de çalışır</small></span></li>
-          <li><span class="ad">Sıcaklıklar için PawnIO<small>İsteğe bağlı, bir kez kurulur; Microsoft imzalı, açık kaynak</small></span>
+          <li><span class="ad">Ek kurulum yok<small>Çift tıkla açılır; USB bellekten ve internetsiz çalışır</small></span></li>
+          <li><span class="ad">Yerleşik PawnIO sensör sürücüsü<small>Microsoft imzalı, açık kaynak; ilk açılışta otomatik kurulur</small></span>
             <a href="https://pawnio.eu">pawnio.eu</a></li>
+          <li><span class="ad">Oyun içi FPS &amp; donanım sayacı (F10)<small>Hile korumalarıyla uyumlu (ETW); sistem tepsisinde çalışır</small></span></li>
         </ul>
       </article>
     </div>
@@ -121,10 +122,10 @@
     </div>
     <div class="not">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/><path d="M12 15.5v-5"/></svg>
-      <p><b>İşlemci sıcaklığı görünmüyorsa:</b> <a href="https://pawnio.eu">PawnIO</a>'yu bir kez kur ve PCData'yı
-        yönetici olarak aç. PawnIO, Microsoft imzalı, açık kaynaklı bir sürücüdür; test kipi gerektirmez ve Güvenli
-        Önyükleme açıkken de çalışır. PCData'nın kullandığı modüller programın içindedir, ayrıca bir şey indirmen
-        gerekmez.</p>
+      <p><b>İşlemci sıcaklığı ve bellek zamanlamaları:</b> Microsoft imzalı, açık kaynaklı
+        <a href="https://pawnio.eu">PawnIO</a> sürücüsü ve imzalı modülleri artık <b>PCData.exe'nin içinde gömülüdür</b>.
+        Temiz bir Windows'ta programı yönetici olarak açtığında ayrıca bir şey indirmeden kendiliğinden kurulur;
+        Güvenli Önyükleme ve hile korumalarıyla uyumludur.</p>
     </div>
     <div class="not">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
@@ -145,9 +146,9 @@
     <p>Windows 10 and 11, 64-bit:
       <a href="https://github.com/whosaidreal/pcdata-app/releases/latest/download/PCData.exe">PCData.exe</a>, a single
       portable file; no installation. The file is not code-signed: if Windows says "Windows protected your PC", choose
-      <b>More info › Run anyway</b>. On an administrator account Windows then asks for permission; with it, drives and
-      sensors are read in full, and PCData still changes nothing. For CPU temperature and live memory timings, install
-      <a href="https://pawnio.eu">PawnIO</a> once.</p>
+      <b>More info › Run anyway</b>. On an administrator account Windows then asks for permission; with it, drives,
+      ETW FPS overlay and sensors are read in full — the official <a href="https://pawnio.eu">PawnIO</a> driver is
+      bundled inside and installs automatically offline on first run.</p>
   </div>
 </section>
 </main>

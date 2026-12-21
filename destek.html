@@ -59,14 +59,21 @@
   </details>
   <details>
     <summary>İşlemci sıcaklığı, voltajı ya da bellek zamanlamaları görünmüyor</summary>
-    <ol>
-      <li><a href="https://pawnio.eu">pawnio.eu</a> adresinden PawnIO'yu bir kez kur. Microsoft imzalı, açık kaynaklı bir
-        sürücüdür; test kipi gerektirmez, Güvenli Önyükleme açıkken de çalışır.</li>
-      <li>PCData'yı yönetici olarak aç (ya da sayfadaki <b>Yönetici olarak aç</b> düğmesine bas).</li>
-    </ol>
-    <p>İşlemci sıcaklığı Intel işlemcilerde ve AMD Ryzen (Zen) işlemcilerde okunur. Canlı bellek zamanlamaları ve yonga
-      seti sıcaklığı Intel platformlarda okunur. PawnIO kurulu değilse PCData yine çalışır; ilgili yerde ne gerektiği
-      yazar.</p>
+    <p>PCData, Microsoft imzalı açık kaynaklı <a href="https://pawnio.eu">PawnIO</a> sürücüsünü ve modüllerini kendi
+      içinde taşır. Yönetici olarak ilk açılışta kurulu değilse internetsiz olarak otomatik kurulur ve tüm sensörler
+      hemen etkinleşir. Standart kullanıcı hesabıyla açıldıysan sayfadaki <b>Yönetici olarak aç</b> düğmesine basman
+      yeterlidir.</p>
+    <p>İşlemci sıcaklığı Intel ve AMD Ryzen (Zen) işlemcilerde; canlı bellek zamanlamaları ve yonga seti sıcaklığı Intel
+      platformlarda okunur. Test kipi gerekmez ve Güvenli Önyükleme açıkken çalışır.</p>
+  </details>
+  <details>
+    <summary>Oyun içi FPS ve sıcaklık sayacı (F10) nasıl kullanılır?</summary>
+    <p>Özet sayfasının sağ üstündeki <b>Sayacı Aç (F10)</b> düğmesine basabilir ya da bilgisayarın herhangi bir yerinden
+      <b>F10</b> tuşuyla açıp kapatabilirsin. Sağ üstteki <b>Sistem tepsisine küçült</b> simgesiyle programı tepsiye
+      indirdiğinde sayaç arka planda çalışmaya devam eder.</p>
+    <p>FPS, %1 Low, %0,1 Low ve kare süresi grafiği hiçbir oyuna DLL enjekte etmeden Windows'un salt okunur ETW
+      olaylarıyla ölçülür; Riot Vanguard ve diğer hile korumalarıyla uyumludur. Şeffaf üst katman Kenarlıksız Tam Ekran
+      (Borderless Windowed) ve DX12/Vulkan oyunlarda oyunun üstünde görünür.</p>
   </details>
   <details>
     <summary>Ekran kartının bazı bilgileri eksik</summary>
@@ -140,9 +147,17 @@
     </details>
     <details>
       <summary>CPU temperature, voltage or memory timings are missing</summary>
-      <p>Install <a href="https://pawnio.eu">PawnIO</a> once (a Microsoft-signed, open-source driver that works with
-        Secure Boot on and needs no test mode), then open PCData as administrator. CPU temperature is read on Intel and AMD
-        Ryzen (Zen) processors; live memory timings and chipset temperature on Intel platforms.</p>
+      <p>The official Microsoft-signed <a href="https://pawnio.eu">PawnIO</a> driver is bundled inside PCData and
+        installs automatically offline when opened as administrator (no test mode, Secure Boot &amp; anticheat safe).
+        CPU temperature is read on Intel and AMD Ryzen (Zen) processors; live memory timings and chipset temperature on
+        Intel platforms.</p>
+    </details>
+    <details>
+      <summary>How does the F10 in-game FPS &amp; hardware overlay work?</summary>
+      <p>Click <b>Sayacı Aç (F10)</b> on the Summary page or press <b>F10</b> anywhere, and minimize PCData to the system
+        tray using the tray button in the title bar. FPS, 1% Low, 0.1% Low and frame time are captured via read-only
+        Windows ETW events with zero DLL injection or hooking (compatible with Riot Vanguard and other anticheats; visible
+        over Borderless Windowed and DX12/Vulkan Flip-Model games).</p>
     </details>
     <details>
       <summary>Where is the disk history kept?</summary>

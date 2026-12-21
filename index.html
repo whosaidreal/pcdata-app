@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PCData · Donanım ve disk sağlığı</title>
-<meta name="description" content="İşlemci, ekran kartı, bellek, anakart ve disklerin: bilgileri, canlı sıcaklıkları ve sağlığı tek pencerede. Ücretsiz, kurulumsuz, tek dosya; Windows için.">
+<meta name="description" content="İşlemci, ekran kartı, bellek, anakart, PCIe kartlar, disk sağlığı ve F10 oyun içi FPS sayacı tek pencerede. Ücretsiz, kurulumsuz, tek dosya; Windows için.">
 <meta name="theme-color" content="#0a1017">
 <link rel="icon" href="img/simge-32.png" sizes="32x32">
 <link rel="icon" href="img/simge-64.png" sizes="64x64">
@@ -39,21 +39,21 @@
     <div>
       <span class="etiket">Ücretsiz · <span lang="en">Windows</span> · Kurulumsuz</span>
       <h1>Bilgisayarın, <em>tek bakışta</em></h1>
-      <p class="alt">İşlemci, ekran kartı, bellek, anakart ve disklerin: bilgileri, canlı sıcaklıkları ve sağlığı tek
-        pencerede. Disklerin kötüye giderse önceden haber verir; tek tıkla bütün bilgisayarın raporunu çıkarır.</p>
+      <p class="alt">İşlemci, ekran kartı, bellek, anakart, PCIe genişletme kartları ve disklerin: gerçekçi donanım
+        görselleri, canlı sıcaklıkları, disk sağlığı ve F10 oyun içi FPS sayacı tek pencerede.</p>
       <div class="dugmeler">
         <a class="dugme" href="indir.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Ücretsiz indir</a>
         <a class="dugme ikincil" href="#ozellikler">Neler gösterir?</a>
       </div>
       <ul class="guven">
-        <li>Tek dosya, kurulum yok</li>
+        <li>Tek dosya, ek kurulum yok</li>
         <li>İnternete bağlanmaz</li>
-        <li>Hiçbir ayarı değiştirmez</li>
+        <li>Hile korumalarıyla uyumlu</li>
       </ul>
     </div>
     <div class="vitrin">
       <img class="pc" src="img/pc-ozet.webp" width="1440" height="860" fetchpriority="high"
-           alt="PCData'nın Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart ve dört diskin sağlık halkaları">
+           alt="PCData 2.1 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve F10 oyun sayacı düğmesi">
     </div>
   </div>
 </section>
@@ -67,51 +67,72 @@
     </div>
     <div class="izgara">
       <article class="kart">
+        <img src="img/kart-anakart.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="Anakart sayfası: etkileşimli ATX anakart şeması, dolu bellek yuvaları, PCIe x16 ekran kartı ve PCIe x4 ses kartı yuvası">
+        <div class="metin"><span class="tur">Anakart</span><h3>Etkileşimli anakart haritası</h3>
+          <p>İşlemci soketi, dolu/boş bellek yuvaları, M.2 NVMe, PCIe x16 ve PCIe x4/x1 genişletme yuvaları canlı şemada.
+            İstediğin parçaya tıkla, doğrudan sayfasına git.</p></div>
+      </article>
+      <article class="kart">
         <img src="img/kart-islemci.webp" width="900" height="675" loading="lazy" decoding="async"
              alt="İşlemci sayfası: yük göstergesi, anlık hız, sıcaklık ve voltaj, canlı yük ve sıcaklık grafikleri, çekirdek sıcaklıkları">
         <div class="metin"><span class="tur">İşlemci</span><h3>Çekirdek çekirdek</h3>
           <p>Son 90 saniyenin yükü ve sıcaklığı canlı grafikte; her çekirdeğin sıcaklığı ve hızı renkli bir ısı
-            haritasında. Voltaj, güç, Turbo sınırları (PL1/PL2), önbellekler ve komut setleri.</p></div>
+            haritasında. Voltaj, güç, Turbo sınırları (PL1/PL2) ve önbellekler.</p></div>
       </article>
       <article class="kart">
         <img src="img/kart-ekran.webp" width="900" height="675" loading="lazy" decoding="async"
-             alt="Ekran kartı sayfası: yük, bellek, hız ve güç kutuları, canlı yük ve sıcaklık grafikleri">
-        <div class="metin"><span class="tur">Ekran kartı</span><h3>Kartın iç yüzü</h3>
-          <p>Model, kart üreticisi, mimari ve bellek. NVIDIA kartlarda sıcaklık, saat hızları, çekilen güç ve sınırı,
-            fan, P-State ve kartı neyin yavaşlattığı; diğer kartlarda Windows'un sayaçları.</p></div>
+             alt="Ekran kartı sayfası: canlı fanlı 3 fanlı ekran kartı görseli, PCB X-Ray geçişi, yük, bellek, hız ve güç grafikleri">
+        <div class="metin"><span class="tur">Ekran kartı</span><h3>Canlı fanlar &amp; PCB X-Ray</h3>
+          <p>Kartının fanları gerçek hızında döner; tek tıkla X-Ray görünümüne geçip GPU çekirdeğini ve VRAM çiplerini gör.
+            Sıcaklık, saat hızları, güç sınırı, P-State ve PCIe bağlantısı.</p></div>
       </article>
       <article class="kart">
         <img src="img/kart-bellek.webp" width="900" height="675" loading="lazy" decoding="async"
-             alt="Bellek sayfası: dört dolu yuvanın şeması ve her modülün üreticisi, hızı, XMP profili">
-        <div class="metin"><span class="tur">Bellek</span><h3>Hangi yuvada ne var?</h3>
-          <p>Anakarttaki bellek yuvalarının şeması; her modülün üreticisi, parça numarası, fabrika ve XMP hızı. Anakartın
-            ve işlemcinin hız sınırını bilir, yersiz "XMP'yi aç" uyarısı vermez.</p></div>
+             alt="Bellek sayfası: Corsair Vengeance LPX X-Ray görünümü, 8 adet 1 GB Samsung C-Die çipi ve canlı bellek zamanlamaları">
+        <div class="metin"><span class="tur">Bellek</span><h3>Gerçek çip haritası &amp; XMP</h3>
+          <p>Her modülün fiziksel görünümünü ve içindeki DRAM çiplerini (Samsung C-Die, B-Die, SK hynix, Micron) çizer.
+            Canlı zamanlamaları okur; platform sınırını bilir, yersiz XMP uyarısı vermez.</p></div>
       </article>
       <article class="kart">
         <img src="img/kart-disk.webp" width="900" height="675" loading="lazy" decoding="async"
-             alt="Depolama sayfası: yüzde 96 kalan ömür halkası, sıcaklık, çalışma süresi ve S.M.A.R.T. tablosu">
-        <div class="metin"><span class="tur">Depolama</span><h3>Disklerin sağlığı</h3>
-          <p>S.M.A.R.T. değerleri Türkçe adlarıyla; sağlık ve performans puanı, tahmini kalan ömür, SSD'lerde yazılan
-            toplam veri. Sağlık kararı CrystalDiskInfo'nun kurallarıyla verilir.</p></div>
+             alt="Depolama sayfası: gerçek devir hızında dönen şeffaf 7200 RPM HDD, doluluk çubuğu ve anlaşılır Türkçe S.M.A.R.T. tablosu">
+        <div class="metin"><span class="tur">Depolama</span><h3>Şeffaf disk vitrini &amp; S.M.A.R.T.</h3>
+          <p>HDD'ler şeffaf kapakla gerçek RPM oranında döner; NVMe ve SATA SSD'ler modeline göre çizilir. Onluk S.M.A.R.T.
+            tablosu her satırın ne anlama geldiğini sade Türkçeyle açıklar.</p></div>
+      </article>
+      <article class="kart">
+        <img src="img/kart-pcie.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="PCIe Kartlar sayfası: Sound Blaster Z ses kartı görseli, ağ adaptörleri ve USB denetleyicilerinin PCIe bağlantı hızları">
+        <div class="metin"><span class="tur">PCIe Kartlar</span><h3>Ses, ağ ve genişletme yuvaları</h3>
+          <p>Anakartındaki ses kartlarını (Sound Blaster vb.), 2.5GbE/Ethernet ağ adaptörlerini ve USB denetleyicilerini
+            harici/tümleşik ayrımıyla, PCIe hızı ve sürücü bilgisiyle gösterir.</p></div>
+      </article>
+      <article class="kart">
+        <img src="img/kart-osd.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="Oyun içi şeffaf OSD sayacı: 142 FPS, %1 Low, %0,1 Low, kare süresi grafiği ve renkli GPU/CPU/RAM sıcaklıkları">
+        <div class="metin"><span class="tur">Oyun Sayacı · F10</span><h3>Hile koruması dostu OSD</h3>
+          <p>Programı sistem tepsisine indir, oyunda <b>F10</b> ile aç: canlı FPS, %1 / %0,1 Low, kare süresi grafiği ve
+            sıcaklık renkli GPU/CPU/RAM değerleri. Oyuna DLL enjekte etmez (ETW).</p></div>
       </article>
       <article class="kart">
         <img src="img/kart-gecmis.webp" width="900" height="675" loading="lazy" decoding="async"
-             alt="Örnek verilerle disk geçmişi: artan yeniden atanmış kesimler için uyarı ve sıcaklığın günler içindeki grafiği">
+             alt="Disk geçmişi: artan yeniden atanmış kesimler için uyarı ve sıcaklığın günler içindeki grafiği">
         <div class="metin"><span class="tur">Geçmiş</span><h3>Kötüye gidişi erken gör</h3>
-          <p>Her diskin sıcaklığı, sağlığı, yeniden atanan kesimleri ve yazılan veri zaman içinde kaydedilir. Bir değer
+          <p>Her diskin sıcaklığı, sağlığı, yeniden atanan kesimleri ve yazılan verisi zaman içinde kaydedilir. Bir değer
             kötüleşirse açık bir uyarı çıkar; yedeğini vaktinde alırsın.</p></div>
       </article>
       <article class="kart">
         <img src="img/kart-rapor.webp" width="900" height="675" loading="lazy" decoding="async"
              alt="Rapor sayfası: hata, uyarı ve bilgi sayıları, teşhis özeti ve öneriler">
         <div class="metin"><span class="tur">Rapor</span><h3>Tek tıkla tam rapor</h3>
-          <p>Bütün bilgisayarın donanım ve sağlık raporu: bulunan sorunlar ve ne yapman gerektiği. <code>.txt</code>
+          <p>Bütün bilgisayarın 88 sütunluk donanım ve sağlık raporu: bulunan sorunlar ve çözüm önerileri. <code>.txt</code>
             olarak kaydet ya da kopyala; yardım isterken tek seferde her şeyi anlatır.</p></div>
       </article>
     </div>
-    <p class="dipnot"><b>Ayrıca:</b> anakart, yonga seti, BIOS, Güvenli Önyükleme ve ekran kartının PCIe bağlantı hızı;
-      başlık çubuğunda canlı sıcaklık hapları; herhangi bir satıra tıklayınca değeri kopyalama; pencere açmadan rapor
-      (<code>PCData.exe --rapor rapor.txt</code>). Kısayollar: F5 yenile, Ctrl+S raporu kaydet.</p>
+    <p class="dipnot"><b>Ayrıca:</b> başlık çubuğunda canlı sıcaklık hapları ve sistem tepsisine küçültme; herhangi bir
+      satıra tıklayınca değeri kopyalama; pencere açmadan rapor (<code>PCData.exe --rapor rapor.txt</code>).
+      Kısayollar: <b>F10</b> oyun sayacı, <b>F5</b> yenile, <b>Ctrl+S</b> raporu kaydet.</p>
   </div>
 </section>
 
@@ -173,12 +194,12 @@
     <div class="surucu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/><path d="M12 15.5v-5"/></svg>
       <div>
-        <h3>İşlemci sıcaklığı için: PawnIO</h3>
-        <p>Bilgilerin çoğu hemen görünür. İşlemci sıcaklığı, voltajı ve gücü, belleğin canlı zamanlamaları ve yonga seti
-          sıcaklığı ise donanımdan okunur; bunun için PCData'nın yönetici olarak açılması ve
-          <a href="https://pawnio.eu">PawnIO</a>'nun bir kez kurulması gerekir. PawnIO, Microsoft imzalı, açık kaynaklı
-          bir sürücüdür; Güvenli Önyükleme açıkken de çalışır.</p>
-        <p class="soluk">Kurulu değilse PCData yine çalışır; yalnızca bu değerlerin yerinde ne gerektiği yazar.</p>
+        <h3>Sensörler kendiliğinden hazır: Yerleşik PawnIO</h3>
+        <p>İşlemci sıcaklığı, voltajı ve gücü, belleğin canlı zamanlamaları, SPD çip bilgisi ve yonga seti sıcaklığı
+          Microsoft imzalı, açık kaynaklı <a href="https://pawnio.eu">PawnIO</a> sürücüsüyle okunur. PCData, resmi
+          PawnIO kurulumunu ve imzalı modüllerini <b>kendi içinde taşır</b>: temiz bir Windows'ta yönetici olarak ilk
+          açtığında internet bile gerekmeden sessizce kurulur ve tüm değerler anında görünür.</p>
+        <p class="soluk">Güvenli Önyükleme (Secure Boot) açıkken ve Riot Vanguard gibi hile korumalarıyla sorunsuz çalışır.</p>
       </div>
     </div>
   </div>
@@ -193,13 +214,13 @@
 <section class="ingilizce" lang="en">
   <div class="kap">
     <h2>In English</h2>
-    <p>PCData is a free hardware and disk-health monitor for Windows. It shows your processor, graphics card, memory,
-      motherboard and drives in one window, with live temperatures and 90-second graphs, a per-core heat map, a memory
-      slot map with XMP profiles, S.M.A.R.T. health and estimated lifetime for every drive, a health history that warns
-      you when a drive gets worse, and a one-click full report with suggestions. It is a single portable file: no
-      installation, no internet connection, no data collection, and it never changes any setting. CPU temperature and
-      live memory timings need administrator rights and the Microsoft-signed, open-source
-      <a href="https://pawnio.eu">PawnIO</a> driver. The interface is in Turkish.</p>
+    <p>PCData is a free hardware, sensor and disk-health monitor for Windows. It shows your processor, graphics card,
+      memory (including real DRAM die &amp; X-Ray chip map), interactive motherboard, PCIe expansion cards (sound, network,
+      USB), and drives (with spinning transparent HDD &amp; Turkish-explained S.M.A.R.T.) in one compact window — plus a
+      non-injecting, anticheat-safe <b>F10</b> in-game FPS / 1% Low / 0.1% Low &amp; hardware OSD overlay powered by
+      Windows ETW. It is a single portable file with the official Microsoft-signed <a href="https://pawnio.eu">PawnIO</a>
+      driver bundled inside for zero-setup offline sensor readings, zero internet traffic, and zero setting changes.
+      The interface is in Turkish.</p>
     <p><a href="indir.html">Download</a> · <a href="destek.html#en">Support</a> · <a href="gizlilik.html#en">Privacy policy</a></p>
   </div>
 </section>

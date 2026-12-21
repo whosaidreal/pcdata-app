@@ -32,11 +32,13 @@ SOFTWARE.
 PCData, islemci sensorlerini ve bellek SPD zamanlamalarini test kipi
 gerekmeden okuyabilmek icin asagidaki acik kaynakli projeleri kullanir:
 
-  PawnIO                       https://pawnio.eu / https://github.com/namazso/PawnIO
+  PawnIO (v2.2.0.0)            https://pawnio.eu / https://github.com/namazso/PawnIO
   Copyright (C) 2025-2026 namazso <admin@namazso.eu>
   Lisans: GNU General Public License v2.0 veya uzeri (DeviceIoControl uzerinden
-          haberlesen bagimsiz programlar icin ozel istisna ile). PawnIO'nun
-          kendisi bu programa gomulmez; kullanici tarafindan ayri kurulur.
+          haberlesen bagimsiz programlar icin ozel istisna ile). Resmi imzali
+          PawnIO_setup.exe kurulum paketi degistirilmeden birlikte dagitilir ve
+          temiz sistemlerde kullaniciya ek indirme adimi cikarmadan PawnIO
+          surucusunu kurar.
 
   PawnIO.Modules (v0.2.12)     https://github.com/namazso/PawnIO.Modules
   Kaynak kodu (bu surum):      https://github.com/namazso/PawnIO.Modules/tree/0.2.12
