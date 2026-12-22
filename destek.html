@@ -59,18 +59,22 @@
   </details>
   <details>
     <summary>İşlemci sıcaklığı, voltajı ya da bellek zamanlamaları görünmüyor</summary>
-    <p>PCData, Microsoft imzalı açık kaynaklı <a href="https://pawnio.eu">PawnIO</a> sürücüsünü ve modüllerini kendi
-      içinde taşır. Yönetici olarak ilk açılışta kurulu değilse internetsiz olarak otomatik kurulur ve tüm sensörler
-      hemen etkinleşir. Standart kullanıcı hesabıyla açıldıysan sayfadaki <b>Yönetici olarak aç</b> düğmesine basman
-      yeterlidir.</p>
+    <p>Bu değerler için Microsoft imzalı, açık kaynaklı <a href="https://pawnio.eu">PawnIO</a> sürücüsü gerekir.
+      PCData resmi kurulum dosyasını kendi içinde taşır: sayfadaki <b>PawnIO'yu kur</b> düğmesine bas ve çıkan pencerede
+      <b>Kur</b> de; internet gerekmez, yönetici izni istenir. Sen onaylamadan hiçbir şey kurulmaz. PawnIO zaten kuruluysa
+      ve sayfada <b>Yönetici olarak aç</b> yazıyorsa o düğmeye basman yeterli. PawnIO'yu istediğin zaman Ayarlar ›
+      Uygulamalar'dan kaldırabilirsin.</p>
     <p>İşlemci sıcaklığı Intel ve AMD Ryzen (Zen) işlemcilerde; canlı bellek zamanlamaları ve yonga seti sıcaklığı Intel
       platformlarda okunur. Test kipi gerekmez ve Güvenli Önyükleme açıkken çalışır.</p>
   </details>
   <details>
-    <summary>Oyun içi FPS ve sıcaklık sayacı (F10) nasıl kullanılır?</summary>
-    <p>Özet sayfasının sağ üstündeki <b>Sayacı Aç (F10)</b> düğmesine basabilir ya da bilgisayarın herhangi bir yerinden
-      <b>F10</b> tuşuyla açıp kapatabilirsin. Sağ üstteki <b>Sistem tepsisine küçült</b> simgesiyle programı tepsiye
-      indirdiğinde sayaç arka planda çalışmaya devam eder.</p>
+    <summary>Oyun içi FPS ve sıcaklık sayacı nasıl kullanılır?</summary>
+    <p>Özet sayfasının sağ üstündeki <b>Sayacı Aç</b> düğmesine basabilir ya da bilgisayarın herhangi bir yerinden
+      <b>Ctrl+Shift+F10</b> ile açıp kapatabilirsin (yalnız F10, Visual Studio ve oyunlar gibi başka programlar
+      kullandığı için seçilmedi). Sağ üstteki <b>Sistem tepsisine küçült</b> simgesiyle programı tepsiye indirdiğinde
+      sayaç arka planda çalışmaya devam eder. Sayaç ekranın sol üst köşesine dayalıdır; rakamlar koyu kenarlı olduğu için
+      her sahnede okunur. Zemini ⋯ menüsünden ya da tepsi menüsünden <b>Sayaç zemini</b> ile değiştirebilirsin: yok,
+      çok hafif (%95 saydam) ya da yarı saydam.</p>
     <p>FPS, %1 Low, %0,1 Low ve kare süresi grafiği hiçbir oyuna DLL enjekte etmeden Windows'un salt okunur ETW
       olaylarıyla ölçülür; Riot Vanguard ve diğer hile korumalarıyla uyumludur. Şeffaf üst katman Kenarlıksız Tam Ekran
       (Borderless Windowed) ve DX12/Vulkan oyunlarda oyunun üstünde görünür.</p>
@@ -108,7 +112,8 @@
     <summary>Nasıl güncellerim, nasıl kaldırırım?</summary>
     <p>Yeni sürüm çıkınca <a href="indir.html">indirme sayfasından</a> indirip eski dosyanın yerine koyman yeterli; disk
       geçmişin ve tema seçimin korunur. Kaldırmak için <b>PCData.exe</b>'yi sil; geçmişi de silmek istersen
-      <code>%LOCALAPPDATA%\PCData</code> klasörünü sil.</p>
+      <code>%LOCALAPPDATA%\PCData</code> klasörünü sil. PawnIO'yu kurduysan onu Ayarlar › Uygulamalar'dan
+      "PawnIO" adıyla kaldırabilirsin.</p>
   </details>
 
   <hr>
@@ -147,14 +152,15 @@
     </details>
     <details>
       <summary>CPU temperature, voltage or memory timings are missing</summary>
-      <p>The official Microsoft-signed <a href="https://pawnio.eu">PawnIO</a> driver is bundled inside PCData and
-        installs automatically offline when opened as administrator (no test mode, Secure Boot &amp; anticheat safe).
+      <p>These need the Microsoft-signed, open-source <a href="https://pawnio.eu">PawnIO</a> driver. Its official
+        installer is bundled inside PCData: press <b>PawnIO'yu kur</b> and confirm; nothing is installed without your
+        consent (no test mode, Secure Boot &amp; anticheat safe). Remove it any time in Settings › Apps.
         CPU temperature is read on Intel and AMD Ryzen (Zen) processors; live memory timings and chipset temperature on
         Intel platforms.</p>
     </details>
     <details>
-      <summary>How does the F10 in-game FPS &amp; hardware overlay work?</summary>
-      <p>Click <b>Sayacı Aç (F10)</b> on the Summary page or press <b>F10</b> anywhere, and minimize PCData to the system
+      <summary>How does the in-game FPS &amp; hardware overlay work?</summary>
+      <p>Click <b>Sayacı Aç</b> on the Summary page or press <b>Ctrl+Shift+F10</b> anywhere, and minimize PCData to the system
         tray using the tray button in the title bar. FPS, 1% Low, 0.1% Low and frame time are captured via read-only
         Windows ETW events with zero DLL injection or hooking (compatible with Riot Vanguard and other anticheats; visible
         over Borderless Windowed and DX12/Vulkan Flip-Model games).</p>

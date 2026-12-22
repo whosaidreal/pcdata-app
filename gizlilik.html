@@ -51,11 +51,12 @@
     bulunur; birisiyle paylaşmadan önce göz atabilirsiniz.</p>
 
   <h2>Sürücü, oyun sayacı ve yönetici izni</h2>
-  <p>Yönetici izniyle açıldığında PCData, işlemci sıcaklığı ve bellek zamanlamaları gibi değerleri okumak için resmi ve
-    değiştirilmemiş, Microsoft imzalı açık kaynaklı <b>PawnIO</b> sürücüsünü (sistemde kurulu değilse) otomatik olarak
-    kurar, kendi salt okunur modüllerini yükler ve kapanınca bırakır. Donanımın, BIOS'un ve disklerin hiçbir ayarı
-    değiştirilmez. Oyun içi FPS sayacı (F10) hiçbir oyuna DLL enjekte etmez; yalnızca Windows'un yerleşik ETW olaylarını
-    salt okunur dinler. İsterseniz PawnIO'yu her zaman Windows'un Program Ekle/Kaldır menüsünden kaldırabilirsiniz.</p>
+  <p>İşlemci sıcaklığı ve bellek zamanlamaları gibi değerler Microsoft imzalı, açık kaynaklı <b>PawnIO</b> sürücüsüyle
+    okunur. PCData, değiştirilmemiş resmi PawnIO kurulum dosyasını içinde taşır ama onu yalnızca siz "PawnIO'yu kur"
+    düğmesine basıp onay verdiğinizde kurar; kendiliğinden hiçbir şey kurmaz. Yönetici izniyle açıldığında kendi salt
+    okunur modüllerini yükler ve kapanınca bırakır. Donanımın, BIOS'un ve disklerin hiçbir ayarı değiştirilmez. Oyun
+    içi FPS sayacı hiçbir oyuna DLL enjekte etmez; yalnızca Windows'un yerleşik ETW olaylarını salt okunur dinler ve
+    sayaç kapanınca dinlemeyi bırakır. PawnIO'yu istediğiniz zaman Ayarlar › Uygulamalar'dan kaldırabilirsiniz.</p>
 
   <h2>Çocuklar</h2>
   <p>PCData hiç kimseden, çocuklar dahil, kişisel bilgi toplamaz.</p>
@@ -92,11 +93,12 @@
       you may want to look it over before sharing it.</p>
 
     <h2>Driver, FPS overlay and administrator rights</h2>
-    <p>When opened with administrator rights, if the Microsoft-signed open-source <b>PawnIO</b> driver is not yet present,
-      PCData installs the unmodified official PawnIO package offline so CPU temperature and live memory timings work out of
-      the box, loads its read-only modules, and releases them on exit. No hardware, BIOS or drive setting is ever modified.
-      The optional F10 FPS overlay reads Windows ETW events only and never injects DLLs or hooks games. PawnIO can be
-      uninstalled at any time via Windows Apps &amp; Features.</p>
+    <p>Values such as CPU temperature and live memory timings are read through the Microsoft-signed, open-source
+      <b>PawnIO</b> driver. PCData carries the unmodified official PawnIO installer but runs it only when you press
+      "PawnIO'yu kur" and confirm; it never installs anything on its own. When opened with administrator rights it loads
+      its read-only modules and releases them on exit. No hardware, BIOS or drive setting is ever modified. The optional
+      FPS overlay reads Windows ETW events only, never injects DLLs or hooks games, and stops listening when it is turned
+      off. PawnIO can be uninstalled at any time in Settings › Apps.</p>
 
     <h2>Children</h2>
     <p>PCData collects no personal information from anyone, including children.</p>

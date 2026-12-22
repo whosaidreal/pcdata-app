@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PCData · Donanım ve disk sağlığı</title>
-<meta name="description" content="İşlemci, ekran kartı, bellek, anakart, PCIe kartlar, disk sağlığı ve F10 oyun içi FPS sayacı tek pencerede. Ücretsiz, kurulumsuz, tek dosya; Windows için.">
+<meta name="description" content="İşlemci, ekran kartı, bellek, anakart, PCIe kartlar, disk sağlığı ve oyun içi FPS sayacı tek pencerede. Ücretsiz, kurulumsuz, tek dosya; Windows için.">
 <meta name="theme-color" content="#0a1017">
 <link rel="icon" href="img/simge-32.png" sizes="32x32">
 <link rel="icon" href="img/simge-64.png" sizes="64x64">
@@ -40,7 +40,7 @@
       <span class="etiket">Ücretsiz · <span lang="en">Windows</span> · Kurulumsuz</span>
       <h1>Bilgisayarın, <em>tek bakışta</em></h1>
       <p class="alt">İşlemci, ekran kartı, bellek, anakart, PCIe genişletme kartları ve disklerin: gerçekçi donanım
-        görselleri, canlı sıcaklıkları, disk sağlığı ve F10 oyun içi FPS sayacı tek pencerede.</p>
+        görselleri, canlı sıcaklıkları, disk sağlığı ve oyun içi FPS sayacı tek pencerede.</p>
       <div class="dugmeler">
         <a class="dugme" href="indir.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Ücretsiz indir</a>
         <a class="dugme ikincil" href="#ozellikler">Neler gösterir?</a>
@@ -53,7 +53,7 @@
     </div>
     <div class="vitrin">
       <img class="pc" src="img/pc-ozet.webp" width="1440" height="860" fetchpriority="high"
-           alt="PCData 2.1 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve F10 oyun sayacı düğmesi">
+           alt="PCData 2.1 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve oyun sayacı düğmesi">
     </div>
   </div>
 </section>
@@ -77,7 +77,7 @@
         <img src="img/kart-islemci.webp" width="900" height="675" loading="lazy" decoding="async"
              alt="İşlemci sayfası: yük göstergesi, anlık hız, sıcaklık ve voltaj, canlı yük ve sıcaklık grafikleri, çekirdek sıcaklıkları">
         <div class="metin"><span class="tur">İşlemci</span><h3>Çekirdek çekirdek</h3>
-          <p>Son 90 saniyenin yükü ve sıcaklığı canlı grafikte; her çekirdeğin sıcaklığı ve hızı renkli bir ısı
+          <p>Son 5 dakikanın yükü ve sıcaklığı canlı grafikte; her çekirdeğin sıcaklığı ve hızı renkli bir ısı
             haritasında. Voltaj, güç, Turbo sınırları (PL1/PL2) ve önbellekler.</p></div>
       </article>
       <article class="kart">
@@ -110,10 +110,9 @@
       </article>
       <article class="kart">
         <img src="img/kart-osd.webp" width="900" height="675" loading="lazy" decoding="async"
-             alt="Oyun içi şeffaf OSD sayacı: 142 FPS, %1 Low, %0,1 Low, kare süresi grafiği ve renkli GPU/CPU/RAM sıcaklıkları">
-        <div class="metin"><span class="tur">Oyun Sayacı · F10</span><h3>Hile koruması dostu OSD</h3>
-          <p>Programı sistem tepsisine indir, oyunda <b>F10</b> ile aç: canlı FPS, %1 / %0,1 Low, kare süresi grafiği ve
-            sıcaklık renkli GPU/CPU/RAM değerleri. Oyuna DLL enjekte etmez (ETW).</p></div>
+             alt="Oyun içi sayaç parlak bir gökyüzünün önünde: koyu kenarlı iri rakamlarla FPS, %1 ve %0,1 Low, kare süresi grafiği, GPU, VRAM, CPU ve RAM">
+        <div class="metin"><span class="tur">Oyun Sayacı · Ctrl+Shift+F10</span><h3>Az yer kaplar, her sahnede okunur</h3>
+          <p>Programı sistem tepsisine indir, oyunda <b>Ctrl+Shift+F10</b> ile aç: ekranın sol üst köşesinde iri, koyu kenarlı rakamlarla FPS, %1 / %0,1 Low, kare süresi grafiği, GPU, VRAM, CPU ve RAM. Zemini neredeyse görünmez (%95 saydam) ya da tamamen kapalı olabilir. Oyuna DLL enjekte etmez (ETW).</p></div>
       </article>
       <article class="kart">
         <img src="img/kart-gecmis.webp" width="900" height="675" loading="lazy" decoding="async"
@@ -132,7 +131,7 @@
     </div>
     <p class="dipnot"><b>Ayrıca:</b> başlık çubuğunda canlı sıcaklık hapları ve sistem tepsisine küçültme; herhangi bir
       satıra tıklayınca değeri kopyalama; pencere açmadan rapor (<code>PCData.exe --rapor rapor.txt</code>).
-      Kısayollar: <b>F10</b> oyun sayacı, <b>F5</b> yenile, <b>Ctrl+S</b> raporu kaydet.</p>
+      Kısayollar: <b>Ctrl+Shift+F10</b> oyun sayacı, <b>F5</b> yenile, <b>Ctrl+S</b> raporu kaydet.</p>
   </div>
 </section>
 
@@ -194,11 +193,12 @@
     <div class="surucu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/><path d="M12 15.5v-5"/></svg>
       <div>
-        <h3>Sensörler kendiliğinden hazır: Yerleşik PawnIO</h3>
+        <h3>İşlemci sıcaklığı için: PawnIO (isteğe bağlı)</h3>
         <p>İşlemci sıcaklığı, voltajı ve gücü, belleğin canlı zamanlamaları, SPD çip bilgisi ve yonga seti sıcaklığı
           Microsoft imzalı, açık kaynaklı <a href="https://pawnio.eu">PawnIO</a> sürücüsüyle okunur. PCData, resmi
-          PawnIO kurulumunu ve imzalı modüllerini <b>kendi içinde taşır</b>: temiz bir Windows'ta yönetici olarak ilk
-          açtığında internet bile gerekmeden sessizce kurulur ve tüm değerler anında görünür.</p>
+          PawnIO kurulum dosyasını ve imzalı modüllerini <b>kendi içinde taşır</b>: ilgili sayfadaki <b>PawnIO'yu kur</b>
+          düğmesine basıp onay verirsen internet gerekmeden kurulur. Sen onaylamadan hiçbir şey kurulmaz; kurmasan da
+          PCData çalışır. İstediğin zaman Ayarlar › Uygulamalar'dan kaldırabilirsin.</p>
         <p class="soluk">Güvenli Önyükleme (Secure Boot) açıkken ve Riot Vanguard gibi hile korumalarıyla sorunsuz çalışır.</p>
       </div>
     </div>
@@ -217,7 +217,7 @@
     <p>PCData is a free hardware, sensor and disk-health monitor for Windows. It shows your processor, graphics card,
       memory (including real DRAM die &amp; X-Ray chip map), interactive motherboard, PCIe expansion cards (sound, network,
       USB), and drives (with spinning transparent HDD &amp; Turkish-explained S.M.A.R.T.) in one compact window — plus a
-      non-injecting, anticheat-safe <b>F10</b> in-game FPS / 1% Low / 0.1% Low &amp; hardware OSD overlay powered by
+      non-injecting, anticheat-safe <b>Ctrl+Shift+F10</b> in-game FPS / 1% Low / 0.1% Low &amp; hardware OSD overlay powered by
       Windows ETW. It is a single portable file with the official Microsoft-signed <a href="https://pawnio.eu">PawnIO</a>
       driver bundled inside for zero-setup offline sensor readings, zero internet traffic, and zero setting changes.
       The interface is in Turkish.</p>
