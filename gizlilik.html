@@ -52,8 +52,9 @@
 
   <h2>Sürücü, oyun sayacı ve yönetici izni</h2>
   <p>İşlemci sıcaklığı ve bellek zamanlamaları gibi değerler Microsoft imzalı, açık kaynaklı <b>PawnIO</b> sürücüsüyle
-    okunur. PCData, değiştirilmemiş resmi PawnIO kurulum dosyasını içinde taşır ama onu yalnızca siz "PawnIO'yu kur"
-    düğmesine basıp onay verdiğinizde kurar; kendiliğinden hiçbir şey kurmaz. Yönetici izniyle açıldığında kendi salt
+    okunur. PCData, değiştirilmemiş resmi PawnIO kurulum dosyasını içinde taşır; PawnIO kurulu değilse ilk açılışta
+    bir kez sorar ve yalnızca siz "Kur" dediğinizde kurar ("Kapat" derseniz PCData kapanır, hiçbir şey kurulmaz).
+    Kendiliğinden hiçbir şey kurmaz. Yönetici izniyle açıldığında kendi salt
     okunur modüllerini yükler ve kapanınca bırakır. Donanımın, BIOS'un ve disklerin hiçbir ayarı değiştirilmez. Oyun
     içi FPS sayacı hiçbir oyuna DLL enjekte etmez; yalnızca Windows'un yerleşik ETW olaylarını salt okunur dinler ve
     sayaç kapanınca dinlemeyi bırakır. PawnIO'yu istediğiniz zaman Ayarlar › Uygulamalar'dan kaldırabilirsiniz.</p>
@@ -94,8 +95,9 @@
 
     <h2>Driver, FPS overlay and administrator rights</h2>
     <p>Values such as CPU temperature and live memory timings are read through the Microsoft-signed, open-source
-      <b>PawnIO</b> driver. PCData carries the unmodified official PawnIO installer but runs it only when you press
-      "PawnIO'yu kur" and confirm; it never installs anything on its own. When opened with administrator rights it loads
+      <b>PawnIO</b> driver. PCData carries the unmodified official PawnIO installer; if PawnIO is missing it asks once on
+      first start and installs it only if you choose "Kur" ("Kapat" closes PCData and installs nothing). It never installs
+      anything on its own. When opened with administrator rights it loads
       its read-only modules and releases them on exit. No hardware, BIOS or drive setting is ever modified. The optional
       FPS overlay reads Windows ETW events only, never injects DLLs or hooks games, and stops listening when it is turned
       off. PawnIO can be uninstalled at any time in Settings › Apps.</p>

@@ -44,7 +44,7 @@
   <div class="kap">
     <img src="img/simge-180.png" width="88" height="88" alt="">
     <h1>PCData'yı indir</h1>
-    <p>Ücretsiz · Sürüm <span data-surum>2.1.1</span> · <span data-tarih>22 Aralık 2026</span></p>
+    <p>Ücretsiz · Sürüm <span data-surum>2.1.2</span> · <span data-tarih>22 Aralık 2026</span></p>
   </div>
 </section>
 
@@ -65,8 +65,8 @@
           <small>PCData.exe · tek dosya · <span data-boyut="PCData.exe">4 MB</span></small>
         </a>
         <ul class="secenekler">
-          <li><span class="ad">Ek kurulum yok<small>Çift tıkla açılır; USB bellekten ve internetsiz çalışır</small></span></li>
-          <li><span class="ad">İsteğe bağlı PawnIO sensör sürücüsü<small>Microsoft imzalı, açık kaynak; istersen tek tıkla, onayınla kurulur</small></span>
+          <li><span class="ad">Program kurulmaz<small>Çift tıkla açılır; USB bellekten ve internetsiz çalışır</small></span></li>
+          <li><span class="ad">PawnIO sensör sürücüsü<small>Microsoft imzalı, açık kaynak; ilk açılışta bir kez sorulur, internetsiz kurulur</small></span>
             <a href="https://pawnio.eu">pawnio.eu</a></li>
           <li><span class="ad">Oyun içi FPS &amp; donanım sayacı (Ctrl+Shift+F10)<small>Hile korumalarıyla uyumlu (ETW); sistem tepsisinde çalışır</small></span></li>
         </ul>
@@ -80,7 +80,7 @@
   <div class="kap">
     <div class="bolum-baslik">
       <h2>Üç adımda</h2>
-      <p>Kurulum yok; bir dakika sürmez.</p>
+      <p>Program kurulmaz; ilk açılışta yalnızca sensör sürücüsü bir kez kurulur. Bir dakika sürmez.</p>
       <div class="cizgi"></div>
     </div>
     <div class="adimlar">
@@ -107,7 +107,7 @@
         <h3>İzin ver</h3>
         <p>Yönetici hesabındaysan Windows <b>"Bu uygulamanın değişiklik yapmasına izin vermek istiyor musunuz?"</b> diye
           sorar: <b>Evet</b> de. Bu izinle diskler ve sensörler eksiksiz okunur; PCData hiçbir ayarı değiştirmez.
-          <b>Hayır</b> dersen ya da standart hesaptaysan yine açılır, birkaç değer eksik kalır.</p>
+          İlk açılışta PCData, sensörleri okuyan <b>PawnIO</b> sürücüsü için bir kez sorar: <b>Kur</b> de (Enter yeter).</p>
       </div>
     </div>
   </div>
@@ -124,8 +124,8 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/><path d="M12 15.5v-5"/></svg>
       <p><b>İşlemci sıcaklığı ve bellek zamanlamaları:</b> Microsoft imzalı, açık kaynaklı
         <a href="https://pawnio.eu">PawnIO</a> sürücüsü ve imzalı modülleri artık <b>PCData.exe'nin içinde gömülüdür</b>.
-        Kurulu değilse ilgili sayfadaki <b>PawnIO'yu kur</b> düğmesine basıp onay vermen yeter; ayrıca bir şey
-        indirmen gerekmez. Sen onaylamadan hiçbir şey kurulmaz. Güvenli Önyükleme ve hile korumalarıyla uyumludur.</p>
+        Kurulu değilse PCData ilk açılışta bir kez sorar; <b>Kur</b> dersen ayrıca bir şey indirmeden birkaç saniyede
+        kurulur. <b>Kapat</b> dersen PCData kapanır. Güvenli Önyükleme ve hile korumalarıyla uyumludur.</p>
     </div>
     <div class="not">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
@@ -149,7 +149,8 @@
       portable file; no installation. The file is not code-signed: if Windows says "Windows protected your PC", choose
       <b>More info › Run anyway</b>. On an administrator account Windows then asks for permission; with it, drives,
       ETW FPS overlay and sensors are read in full. The official <a href="https://pawnio.eu">PawnIO</a> installer is
-      bundled inside; it installs only if you press "PawnIO'yu kur" and confirm. The in-game overlay toggles with
+      bundled inside: on first start PCData asks once and installs it offline if you choose "Kur" (choosing "Kapat"
+      closes PCData). The in-game overlay toggles with
       <b>Ctrl+Shift+F10</b>.</p>
   </div>
 </section>

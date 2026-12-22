@@ -61,10 +61,10 @@ kişisel bilgisayarınızı korudu" derse **Ek bilgi › Yine de çalıştır**.
 PCData yalnızca okur: donanımın, BIOS'un ve disklerin hiçbir ayarını değiştirmez. İnternete bağlanmaz; hesap, reklam
 ya da veri toplama yoktur. Ayrıntısı [gizlilik sayfasında](https://whosaidreal.github.io/pcdata-app/gizlilik.html).
 
-**İsteğe bağlı sensör sürücüsü (PawnIO):** işlemci sıcaklığı, voltajı ve gücü, belleğin canlı zamanlamaları, SPD çip bilgisi
+**Sensör sürücüsü (PawnIO):** işlemci sıcaklığı, voltajı ve gücü, belleğin canlı zamanlamaları, SPD çip bilgisi
 ve yonga seti sıcaklığı Microsoft imzalı, açık kaynaklı [PawnIO](https://pawnio.eu) ile okunur. Resmi PawnIO kurulumu
-ve imzalı modülleri **PCData.exe'nin içindedir**: "PawnIO'yu kur" düğmesine basıp onay verirsen internet gerekmeden
-kurulur. Sen onaylamadan hiçbir şey kurulmaz; Ayarlar › Uygulamalar'dan kaldırılabilir.
+ve imzalı modülleri **PCData.exe'nin içindedir**: kurulu değilse ilk açılışta bir kez sorulur, "Kur" dersen internet
+gerekmeden kurulur ("Kapat" dersen PCData kapanır). Ayarlar › Uygulamalar'dan kaldırılabilir.
 
 Disk okuma ve sağlık kuralları CrystalDiskInfo ve NVMeInterpreter'dan (MIT) uyarlanmıştır; sensörler PawnIO (GPL-2.0) ve
 PawnIO.Modules (LGPL-2.1) ile okunur. Lisansları: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

@@ -40,9 +40,9 @@ gerekmeden okuyabilmek icin asagidaki acik kaynakli projeleri kullanir:
           metni bu dosyanin sonundadir.
   Resmi imzali PawnIO_setup.exe (v2.2.0.0) kurulum paketi, yayincisinin "This
   installer can be redistributed unmodified." izniyle degistirilmeden PCData'nin
-  icinde dagitilir. Yalnizca kullanici "PawnIO'yu kur" dugmesine basip onay
-  verdiginde calistirilir; kendiliginden kurulmaz. PawnIO, Windows Ayarlar >
-  Uygulamalar'dan kaldirilabilir.
+  icinde dagitilir. PawnIO kurulu degilse PCData ilk acilista bir kez sorar ve
+  yalnizca kullanici "Kur" dediginde calistirilir; sessizce kurulmaz. PawnIO,
+  Windows Ayarlar > Uygulamalar'dan kaldirilabilir.
 
   PawnIO.Modules (v0.2.12)     https://github.com/namazso/PawnIO.Modules
   Kaynak kodu (bu surum):      https://github.com/namazso/PawnIO.Modules/tree/0.2.12
