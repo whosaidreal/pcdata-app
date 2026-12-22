@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gizlilik · PCData</title>
-<meta name="description" content="PCData hiçbir kişisel bilgi toplamaz ve internete bağlanmaz.">
+<meta name="description" content="PCData hiçbir kişisel bilgi toplamaz ve kendiliğinden internete bağlanmaz.">
 <meta name="theme-color" content="#0a1017">
 <link rel="icon" href="img/simge-32.png" sizes="32x32">
 <link rel="icon" href="img/simge-64.png" sizes="64x64">
@@ -31,9 +31,23 @@
     hiçbir kişisel bilgi toplamaz.</p>
 
   <h2>Toplanan ve gönderilen bilgiler</h2>
-  <p>Hiçbir bilgi toplanmaz ve hiçbir yere gönderilmez. PCData internete bağlanmaz; reklam, kullanım istatistiği,
-    güncelleme denetimi veya hesap yoktur. Gerekli sensör sürücüsü bile programın içinde gömülü olduğundan hiç ağ
-    trafiği oluşturmaz.</p>
+  <p>Hiçbir bilgi toplanmaz ve hiçbir yere gönderilmez. PCData kendiliğinden internete bağlanmaz; reklam, kullanım
+    istatistiği, güncelleme denetimi veya hesap yoktur. Gerekli sensör sürücüsü bile programın içinde gömülü olduğundan
+    hiç ağ trafiği oluşturmaz.</p>
+  <p>Ağa bir şey gönderen düğmelerin hepsi <b>Bağlantılar</b> sayfasındadır ve yalnızca siz basınca çalışır:</p>
+  <ul>
+    <li><b>IP'yi göster:</b> internet IP adresinizi öğrenmek için <code>api.ipify.org</code> adresine (yanıt alınamazsa
+      <code>checkip.amazonaws.com</code> adresine) tek bir istek gönderilir. Bu hizmet, ziyaret ettiğiniz her site gibi IP
+      adresinizi görür; PCData ona başka hiçbir bilgi göndermez.</li>
+    <li><b>Tara:</b> yalnızca seçtiğiniz bağlantının yerel ağındaki (ör. modeminizin içindeki) adreslere kısa bir soru
+      gönderir; yanıt veren aygıtlara adlarını ve modellerini sorar (NetBIOS, mDNS, SNMP). İnternete hiçbir şey gitmez.
+      Kurum (etki alanı) ağında ve iş yerinin ana ağında bu düğme kapalıdır.</li>
+    <li><b>Ping at</b> ve <b>Tanımla:</b> yalnızca seçtiğiniz tek aygıta yankı isteği ya da ad / model sorusu gönderir.</li>
+    <li><b>Tarayıcıda aç:</b> aygıtın adresini varsayılan tarayıcınızda açar; bağlantıyı tarayıcınız kurar.</li>
+  </ul>
+  <p>Aygıt üreticileri, programın içindeki IEEE MAC adresi listesinden bulunur; bunun için de internete bağlanılmaz.</p>
+  <p>Bağlantılar sayfasındaki diğer bilgiler (USB ve Bluetooth aygıtları, ekranlar, ağ bağdaştırıcıları, yerel ağda
+    görülen aygıtlar) Windows'un kendi kayıtlarından okunur ve bilgisayarınızdan çıkmaz.</p>
 
   <h2>Bilgisayarınızda saklananlar</h2>
   <p>Yalnızca sizin bilgisayarınızda, Windows kullanıcı hesabınıza ait <code>%LOCALAPPDATA%\PCData</code> klasöründe:</p>
@@ -53,11 +67,12 @@
   <h2>Sürücü, oyun sayacı ve yönetici izni</h2>
   <p>İşlemci sıcaklığı ve bellek zamanlamaları gibi değerler Microsoft imzalı, açık kaynaklı <b>PawnIO</b> sürücüsüyle
     okunur. PCData, değiştirilmemiş resmi PawnIO kurulum dosyasını içinde taşır; PawnIO kurulu değilse ilk açılışta
-    bir kez sorar ve yalnızca siz "Kur" dediğinizde kurar ("Kapat" derseniz PCData kapanır, hiçbir şey kurulmaz).
-    Kendiliğinden hiçbir şey kurmaz. Yönetici izniyle açıldığında kendi salt
+    bir kez sorar ve yalnızca siz "Kur" dediğinizde kurar ("PawnIO'suz aç" derseniz hiçbir şey kurulmaz, PCData
+    sıcaklıksız açılır). Kendiliğinden hiçbir şey kurmaz. Yönetici izniyle açıldığında kendi salt
     okunur modüllerini yükler ve kapanınca bırakır. Donanımın, BIOS'un ve disklerin hiçbir ayarı değiştirilmez. Oyun
     içi FPS sayacı hiçbir oyuna DLL enjekte etmez; yalnızca Windows'un yerleşik ETW olaylarını salt okunur dinler ve
-    sayaç kapanınca dinlemeyi bırakır. PawnIO'yu istediğiniz zaman Ayarlar › Uygulamalar'dan kaldırabilirsiniz.</p>
+    sayaç kapanınca dinlemeyi bırakır. PawnIO'yu istediğiniz zaman Özet sayfasındaki anahtarla ya da Ayarlar › Uygulamalar'dan
+    kaldırabilirsiniz.</p>
 
   <h2>Çocuklar</h2>
   <p>PCData hiç kimseden, çocuklar dahil, kişisel bilgi toplamaz.</p>
@@ -75,8 +90,19 @@
       personal information.</p>
 
     <h2>Information collected and sent</h2>
-    <p>Nothing is collected and nothing is sent anywhere. PCData does not connect to the internet; there are no ads, usage
-      statistics, update checks or accounts. Even the PawnIO sensor driver installer is bundled offline inside the app.</p>
+    <p>Nothing is collected and nothing is sent anywhere. PCData does not connect to the internet on its own; there are no
+      ads, usage statistics, update checks or accounts. Even the PawnIO sensor driver installer is bundled offline inside the app.</p>
+    <p>Only buttons on the <b>Connections</b> page send anything over the network, and only when you press them:</p>
+    <ul>
+      <li><b>Show IP</b> sends a single request to <code>api.ipify.org</code> (or <code>checkip.amazonaws.com</code> if that
+        fails) to learn your public IP address. Like any website, the service sees your IP address; PCData sends it nothing else.</li>
+      <li><b>Scan</b> sends a short query only to addresses on the local network of the connection you pick and asks the
+        devices that answer for their names and models (NetBIOS, mDNS, SNMP). Nothing goes to the internet. It is disabled
+        on company (domain) networks and on the main network of a domain-joined PC.</li>
+      <li><b>Ping</b> and <b>Identify</b> send an echo request or a name/model query to the one device you selected.</li>
+      <li><b>Open in browser</b> opens the device's address in your default browser.</li>
+    </ul>
+    <p>Device makers are looked up in the IEEE MAC address list bundled inside the app; no internet connection is used for that.</p>
 
     <h2>What stays on your computer</h2>
     <p>Only on your computer, in the <code>%LOCALAPPDATA%\PCData</code> folder of your Windows user account:</p>
@@ -96,7 +122,7 @@
     <h2>Driver, FPS overlay and administrator rights</h2>
     <p>Values such as CPU temperature and live memory timings are read through the Microsoft-signed, open-source
       <b>PawnIO</b> driver. PCData carries the unmodified official PawnIO installer; if PawnIO is missing it asks once on
-      first start and installs it only if you choose "Kur" ("Kapat" closes PCData and installs nothing). It never installs
+      first start and installs it only if you choose "Kur" ("PawnIO'suz aç" installs nothing and opens PCData without temperatures). It never installs
       anything on its own. When opened with administrator rights it loads
       its read-only modules and releases them on exit. No hardware, BIOS or drive setting is ever modified. The optional
       FPS overlay reads Windows ETW events only, never injects DLLs or hooks games, and stops listening when it is turned

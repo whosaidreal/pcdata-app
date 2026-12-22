@@ -41,7 +41,8 @@
   <details>
     <summary>Nasıl kurarım?</summary>
     <p>PCData'nın kendisi kurulmaz. <a href="indir.html">İndirme sayfasından</a> <b>PCData.exe</b>'yi indir ve çift tıkla;
-      ilk açılışta sensörleri okuyan PawnIO sürücüsü için bir kez sorar, <b>Kur</b> de. Dosyayı istediğin
+      ilk açılışta sensörleri okuyan PawnIO sürücüsü için bir kez sorar; sıcaklıkları görmek istiyorsan <b>Kur</b> de,
+      istemiyorsan <b>PawnIO'suz aç</b>. Dosyayı istediğin
       klasöre ya da bir USB belleğe koyabilirsin; nerede olursa orada çalışır. Windows 10 ya da 11 (64 bit) yeterli;
       gereken .NET Framework Windows'la birlikte gelir.</p>
   </details>
@@ -59,12 +60,20 @@
       vermek için ilgili sayfadaki <b>Yönetici olarak aç</b> düğmesini kullanabilirsin.</p>
   </details>
   <details>
+    <summary>PCData internete bağlanıyor mu? İş yerinde kullanabilir miyim?</summary>
+    <p>Kendiliğinden hiçbir yere bağlanmaz ve hiçbir bilgi göndermez; her şey Windows'un kendi kayıtlarından okunur.
+      Ağa bir şey gönderen yalnızca iki düğme var, ikisi de <b>Bağlantılar</b> sayfasında ve yalnızca sen basınca çalışır:
+      <b>IP'yi göster</b> internet IP'ni öğrenmek için tek bir istek atar; <b>Ağı tara</b> yalnızca modeminin içindeki
+      yerel ağı yoklar. Kurum (etki alanı) ağlarında tarama düğmesi hiç görünmez, IP düğmesi de önce uyarır.
+      Ayrıntılar <a href="gizlilik.html">Gizlilik</a> sayfasında.</p>
+  </details>
+  <details>
     <summary>İşlemci sıcaklığı, voltajı ya da bellek zamanlamaları görünmüyor</summary>
     <p>Bu değerler için Microsoft imzalı, açık kaynaklı <a href="https://pawnio.eu">PawnIO</a> sürücüsü gerekir.
       PCData resmi kurulum dosyasını kendi içinde taşır ve kurulu değilse ilk açılışta bir kez sorar: <b>Kur</b> dersen
-      internet gerekmeden kurulur. İlk açılışta kurulum teknik bir nedenle olmadıysa sayfadaki <b>PawnIO'yu kur</b>
-      düğmesiyle yeniden deneyebilirsin. PawnIO kuruluysa ve sayfada <b>Yönetici olarak aç</b> yazıyorsa o düğmeye
-      basman yeterli. PawnIO'yu istediğin zaman Ayarlar › Uygulamalar'dan kaldırabilirsin.</p>
+      internet gerekmeden kurulur. Sonradan kurmak ya da kaldırmak için <b>Özet</b> sayfasının sağ üstündeki
+      <b>PawnIO</b> anahtarına bir kez tıkla (Windows yönetici izni sorabilir). PawnIO kuruluysa ve sayfada
+      <b>Yönetici olarak aç</b> yazıyorsa o düğmeye basman yeterli.</p>
     <p>İşlemci sıcaklığı Intel ve AMD Ryzen (Zen) işlemcilerde; canlı bellek zamanlamaları ve yonga seti sıcaklığı Intel
       platformlarda okunur. Test kipi gerekmez ve Güvenli Önyükleme açıkken çalışır.</p>
   </details>
@@ -152,10 +161,18 @@
         standard account it opens without asking and a few values stay empty.</p>
     </details>
     <details>
+      <summary>Does PCData go online? Can I use it at work?</summary>
+      <p>It never connects anywhere on its own and sends no data; everything is read from Windows itself. Only two buttons on
+        the <b>Connections</b> page send anything, and only when you press them: <b>Show IP</b> makes a single request to
+        learn your public IP, and <b>Scan network</b> probes only your local network. On company (domain) networks the scan
+        button is hidden and the IP button warns first. See <a href="gizlilik.html#en">Privacy</a>.</p>
+    </details>
+    <details>
       <summary>CPU temperature, voltage or memory timings are missing</summary>
       <p>These need the Microsoft-signed, open-source <a href="https://pawnio.eu">PawnIO</a> driver. Its official
         installer is bundled inside PCData, which asks once on first start and installs it offline if you choose
-        <b>Kur</b> (no test mode, Secure Boot &amp; anticheat safe). Remove it any time in Settings › Apps.
+        <b>Kur</b> (no test mode, Secure Boot &amp; anticheat safe); <b>PawnIO'suz aç</b> opens PCData without it. Install
+        or remove it later with one click on the <b>PawnIO</b> switch at the top right of the Summary page.
         CPU temperature is read on Intel and AMD Ryzen (Zen) processors; live memory timings and chipset temperature on
         Intel platforms.</p>
     </details>

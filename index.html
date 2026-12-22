@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PCData · Donanım ve disk sağlığı</title>
-<meta name="description" content="İşlemci, ekran kartı, bellek, anakart, PCIe kartlar, disk sağlığı ve oyun içi FPS sayacı tek pencerede. Ücretsiz, kurulumsuz, tek dosya; Windows için.">
+<meta name="description" content="İşlemci, ekran kartı, bellek, anakart, PCIe kartlar, USB ve ağ bağlantıları, disk sağlığı ve oyun içi FPS sayacı tek pencerede. Ücretsiz, kurulumsuz, tek dosya; Windows için.">
 <meta name="theme-color" content="#0a1017">
 <link rel="icon" href="img/simge-32.png" sizes="32x32">
 <link rel="icon" href="img/simge-64.png" sizes="64x64">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PCData">
 <meta property="og:title" content="PCData · Donanım ve disk sağlığı">
-<meta property="og:description" content="Bilgisayarının donanımı, canlı sıcaklıkları ve disklerinin sağlığı tek pencerede. Ücretsiz, kurulumsuz; Windows için.">
+<meta property="og:description" content="Bilgisayarının donanımı, canlı sıcaklıkları, bağlı aygıtları ve disklerinin sağlığı tek pencerede. Ücretsiz, kurulumsuz; Windows için.">
 <meta property="og:url" content="https://whosaidreal.github.io/pcdata-app/">
 <meta property="og:image" content="https://whosaidreal.github.io/pcdata-app/img/paylasim.jpg">
 <meta property="og:image:width" content="1200">
@@ -39,21 +39,21 @@
     <div>
       <span class="etiket">Ücretsiz · <span lang="en">Windows</span> · Kurulumsuz</span>
       <h1>Bilgisayarın, <em>tek bakışta</em></h1>
-      <p class="alt">İşlemci, ekran kartı, bellek, anakart, PCIe genişletme kartları ve disklerin: gerçekçi donanım
-        görselleri, canlı sıcaklıkları, disk sağlığı ve oyun içi FPS sayacı tek pencerede.</p>
+      <p class="alt">İşlemci, ekran kartı, bellek, anakart, PCIe kartlar, bağlı aygıtlar ve diskler: gerçekçi donanım
+        görselleri, canlı sıcaklıklar, bağlantı haritası, disk sağlığı ve oyun içi FPS sayacı tek pencerede.</p>
       <div class="dugmeler">
         <a class="dugme" href="indir.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Ücretsiz indir</a>
         <a class="dugme ikincil" href="#ozellikler">Neler gösterir?</a>
       </div>
       <ul class="guven">
         <li>Tek dosya, program kurulmaz</li>
-        <li>İnternete bağlanmaz</li>
+        <li>Kendiliğinden internete bağlanmaz</li>
         <li>Hile korumalarıyla uyumlu</li>
       </ul>
     </div>
     <div class="vitrin">
       <img class="pc" src="img/pc-ozet.webp" width="1440" height="860" fetchpriority="high"
-           alt="PCData 2.1 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve oyun sayacı düğmesi">
+           alt="PCData 2.2 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve oyun sayacı düğmesi">
     </div>
   </div>
 </section>
@@ -67,6 +67,14 @@
     </div>
     <div class="izgara">
       <article class="kart">
+        <img src="img/kart-baglantilar.webp" width="900" height="675" loading="lazy" decoding="async"
+             alt="Bağlantılar sayfası: bilgisayarın arkası; klavye, fare, USB hub ve altındakiler, USB Ethernet'e bağlı sensör, ikinci LAN'daki sensör ağı ve modem kablolarıyla">
+        <div class="metin"><span class="tur">Bağlantılar · yeni</span><h3>Ne nereye takılı, tek bakışta</h3>
+          <p>Bilgisayarının arkası gerçekteki gibi çizilir, her porttan aygıta bir kablo gider: klavye, fare, USB hub ve
+            altındakiler, USB Ethernet ya da ikinci LAN'daki sensörler, modem ve internet, monitör, kulaklık. Aygıta tıkla;
+            IP'si, sürücüsü, kodları ve resmiyle ayrıntısı açılır.</p></div>
+      </article>
+      <article class="kart">
         <img src="img/kart-anakart.webp" width="900" height="675" loading="lazy" decoding="async"
              alt="Anakart sayfası: etkileşimli ATX anakart şeması, dolu bellek yuvaları, PCIe x16 ekran kartı ve PCIe x4 ses kartı yuvası">
         <div class="metin"><span class="tur">Anakart</span><h3>Etkileşimli anakart haritası</h3>
@@ -77,7 +85,7 @@
         <img src="img/kart-islemci.webp" width="900" height="675" loading="lazy" decoding="async"
              alt="İşlemci sayfası: yük göstergesi, anlık hız, sıcaklık ve voltaj, canlı yük ve sıcaklık grafikleri, çekirdek sıcaklıkları">
         <div class="metin"><span class="tur">İşlemci</span><h3>Çekirdek çekirdek</h3>
-          <p>Son 5 dakikanın yükü ve sıcaklığı canlı grafikte; her çekirdeğin sıcaklığı ve hızı renkli bir ısı
+          <p>Son 30 dakikanın yükü ve sıcaklığı canlı grafikte; her çekirdeğin sıcaklığı ve hızı renkli bir ısı
             haritasında. Voltaj, güç, Turbo sınırları (PL1/PL2) ve önbellekler.</p></div>
       </article>
       <article class="kart">
@@ -176,14 +184,15 @@
       </div>
       <div class="ilke">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        <h3>İnternete bağlanmaz</h3>
-        <p>Hesap, reklam ya da veri toplama yoktur. Bilgilerin bilgisayarından çıkmaz. <a href="gizlilik.html">Gizlilik</a></p>
+        <h3>Kendiliğinden internete bağlanmaz</h3>
+        <p>Hesap, reklam ya da veri toplama yoktur. Bilgilerin bilgisayarından çıkmaz; yalnızca sen "IP'yi göster"
+          dersen tek bir istek gider. <a href="gizlilik.html">Gizlilik</a></p>
       </div>
       <div class="ilke">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 7h4"/><path d="M10 11h4"/></svg>
         <h3>Tek dosya</h3>
-        <p>Program kurulmaz: USB belleğe kopyala, yardım ettiğin bilgisayarda çift tıkla aç. İlk açılışta yalnızca
-          PawnIO sensör sürücüsü bir kez kurulur; iş bitince onu Ayarlar › Uygulamalar'dan kaldırabilirsin.</p>
+        <p>Program kurulmaz: USB belleğe kopyala, yardım ettiğin bilgisayarda çift tıkla aç. PawnIO sensör sürücüsünü
+          kurmak isteyip istemediğin ilk açılışta bir kez sorulur; Özet sayfasındaki anahtarla tek tıkla kurup kaldırabilirsin.</p>
       </div>
     </div>
   </div>
@@ -194,12 +203,14 @@
     <div class="surucu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/><path d="M12 15.5v-5"/></svg>
       <div>
-        <h3>Sensörler için: PawnIO (ilk açılışta bir kez)</h3>
+        <h3>Sensörler için: PawnIO (isteğe bağlı, tek tıkla)</h3>
         <p>İşlemci sıcaklığı, voltajı ve gücü, belleğin canlı zamanlamaları, SPD çip bilgisi ve yonga seti sıcaklığı
           Microsoft imzalı, açık kaynaklı <a href="https://pawnio.eu">PawnIO</a> sürücüsüyle okunur. PCData, resmi
           PawnIO kurulum dosyasını ve imzalı modüllerini <b>kendi içinde taşır</b>: kurulu değilse ilk açılışta bir kez
-          sorar, <b>Kur</b> dersen internet gerekmeden birkaç saniyede kurulur ve bir daha sorulmaz. <b>Kapat</b> dersen
-          PCData kapanır. İstediğin zaman Ayarlar › Uygulamalar'dan kaldırabilirsin.</p>
+          sorar, <b>Kur</b> dersen internet gerekmeden birkaç saniyede kurulur. <b>PawnIO'suz aç</b> dersen PCData yine
+          açılır; yalnızca işlemci sıcaklığı gibi değerler görünmez. Sonra istediğin zaman <b>Özet</b> sayfasının sağ
+          üstündeki <b>PawnIO</b> anahtarıyla tek tıkla kurup kaldırabilirsin; yönetici izni olmayan iş bilgisayarlarında
+          da PCData açılır.</p>
         <p class="soluk">Güvenli Önyükleme (Secure Boot) açıkken ve Riot Vanguard gibi hile korumalarıyla sorunsuz çalışır.</p>
       </div>
     </div>
@@ -217,10 +228,11 @@
     <h2>In English</h2>
     <p>PCData is a free hardware, sensor and disk-health monitor for Windows. It shows your processor, graphics card,
       memory (including real DRAM die &amp; X-Ray chip map), interactive motherboard, PCIe expansion cards (sound, network,
-      USB), and drives (with spinning transparent HDD &amp; Turkish-explained S.M.A.R.T.) in one compact window — plus a
+      USB), a connection map of everything plugged into the PC (the real rear panel with cables to USB devices, hubs,
+      USB-Ethernet sensors, the modem, monitors and headphones), and drives (with spinning transparent HDD &amp; Turkish-explained S.M.A.R.T.) in one compact window — plus a
       non-injecting, anticheat-safe <b>Ctrl+Shift+F10</b> in-game FPS / 1% Low / 0.1% Low &amp; hardware OSD overlay powered by
       Windows ETW. It is a single portable file with the official Microsoft-signed <a href="https://pawnio.eu">PawnIO</a>
-      driver bundled inside for zero-setup offline sensor readings, zero internet traffic, and zero setting changes.
+      driver bundled inside for zero-setup offline sensor readings, no internet traffic unless you press <i>Show IP</i> or <i>Scan</i>, and zero setting changes.
       The interface is in Turkish.</p>
     <p><a href="indir.html">Download</a> · <a href="destek.html#en">Support</a> · <a href="gizlilik.html#en">Privacy policy</a></p>
   </div>

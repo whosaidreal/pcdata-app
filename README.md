@@ -1,7 +1,7 @@
 <p align="center"><img src="img/simge-180.png" width="96" height="96" alt=""></p>
 <h1 align="center">PCData</h1>
 <p align="center"><b>Bilgisayarın, tek bakışta.</b><br>
-İşlemci, ekran kartı, bellek, anakart, PCIe kartlar, disk sağlığı ve oyun içi FPS sayacı tek pencerede.</p>
+İşlemci, ekran kartı, bellek, anakart, PCIe kartlar, bağlı aygıtlar, disk sağlığı ve oyun içi FPS sayacı tek pencerede.</p>
 <p align="center">
   <a href="https://whosaidreal.github.io/pcdata-app/indir.html"><b>⬇ İndir</b></a> ·
   <a href="https://whosaidreal.github.io/pcdata-app/">Tanıtım sayfası</a> ·
@@ -23,8 +23,12 @@ kişisel bilgisayarınızı korudu" derse **Ek bilgi › Yine de çalıştır**.
 
 ## Neler gösterir?
 
-- **Özet (Kokpit):** işlemci ve ekran kartının son 5 dakikası canlı grafikte; bellek doluluğu, anakart ve BIOS, her
+- **Özet (Kokpit):** işlemci ve ekran kartının son 30 dakikası canlı grafikte; bellek doluluğu, anakart ve BIOS, her
   diskin sağlık halkası; sağ üstte **Sayacı Aç** ve **Tam Rapor Al** düğmeleri — tek ekranda kaydırmasız.
+- **Bağlantılar (yeni):** bilgisayarın arkası gerçekteki gibi çizilir; her porttan aygıta bir kablo gider: klavye, fare,
+  USB hub ve altındakiler, USB Ethernet'e ya da ikinci LAN'a bağlı sensörler, modem ve internet, monitör, kulaklık.
+  Aygıta tıklayınca resmi ve bütün kodları (VID/PID, seri no, sürücü, IP/MAC, COM portu) açılır; yerel ağ, ping,
+  tanıma ve tek tıkla `ipconfig /all`. Kendiliğinden internete bağlanmaz.
 - **Anakart:** etkileşimli 2× süper-örneklemeli anakart haritası (işlemci soketi, dolu/boş bellek yuvaları, M.2 NVMe,
   PCIe x16 ve PCIe x4/x1 genişletme yuvaları, PCH ve Super I/O); bileşenlere tıklayarak ilgili sayfaya geçiş.
 - **İşlemci:** çekirdek sıcaklıkları ve hızları ısı haritasında, iş parçacığı başına yük, voltaj, güç, Turbo sınırları
@@ -48,23 +52,26 @@ kişisel bilgisayarınızı korudu" derse **Ek bilgi › Yine de çalıştır**.
 - **Görünüm:** Gece Mavisi, Karbon Koyu ve Açık Tema.
 
 <p align="center">
-  <img src="img/kart-anakart.webp" width="280" alt="Anakart haritası">
-  <img src="img/kart-bellek.webp" width="280" alt="Bellek X-Ray çip haritası">
-  <img src="img/kart-disk.webp" width="280" alt="Depolama şeffaf HDD ve Türkçe S.M.A.R.T.">
+  <img src="img/kart-baglantilar.webp" width="210" alt="Bağlantı haritası">
+  <img src="img/kart-anakart.webp" width="210" alt="Anakart haritası">
+  <img src="img/kart-bellek.webp" width="210" alt="Bellek X-Ray çip haritası">
+  <img src="img/kart-disk.webp" width="210" alt="Depolama şeffaf HDD ve Türkçe S.M.A.R.T.">
 </p>
 <p align="center">
-  <img src="img/kart-ekran.webp" width="280" alt="Ekran kartı vitrini">
-  <img src="img/kart-pcie.webp" width="280" alt="PCIe ses ve ağ kartları">
-  <img src="img/kart-osd.webp" width="280" alt="Oyun içi FPS sayacı">
+  <img src="img/kart-ekran.webp" width="210" alt="Ekran kartı vitrini">
+  <img src="img/kart-pcie.webp" width="210" alt="PCIe ses ve ağ kartları">
+  <img src="img/kart-osd.webp" width="210" alt="Oyun içi FPS sayacı">
+  <img src="img/kart-rapor.webp" width="210" alt="Tam rapor">
 </p>
 
-PCData yalnızca okur: donanımın, BIOS'un ve disklerin hiçbir ayarını değiştirmez. İnternete bağlanmaz; hesap, reklam
-ya da veri toplama yoktur. Ayrıntısı [gizlilik sayfasında](https://whosaidreal.github.io/pcdata-app/gizlilik.html).
+PCData yalnızca okur: donanımın, BIOS'un ve disklerin hiçbir ayarını değiştirmez. Kendiliğinden internete bağlanmaz;
+hesap, reklam ya da veri toplama yoktur. Ayrıntısı [gizlilik sayfasında](https://whosaidreal.github.io/pcdata-app/gizlilik.html).
 
 **Sensör sürücüsü (PawnIO):** işlemci sıcaklığı, voltajı ve gücü, belleğin canlı zamanlamaları, SPD çip bilgisi
 ve yonga seti sıcaklığı Microsoft imzalı, açık kaynaklı [PawnIO](https://pawnio.eu) ile okunur. Resmi PawnIO kurulumu
 ve imzalı modülleri **PCData.exe'nin içindedir**: kurulu değilse ilk açılışta bir kez sorulur, "Kur" dersen internet
-gerekmeden kurulur ("Kapat" dersen PCData kapanır). Ayarlar › Uygulamalar'dan kaldırılabilir.
+gerekmeden kurulur ("PawnIO'suz aç" dersen PCData sıcaklıksız açılır). Özet sayfasının sağ üstündeki anahtarla tek tıkla
+kurulup kaldırılır.
 
 Disk okuma ve sağlık kuralları CrystalDiskInfo ve NVMeInterpreter'dan (MIT) uyarlanmıştır; sensörler PawnIO (GPL-2.0) ve
 PawnIO.Modules (LGPL-2.1) ile okunur. Lisansları: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
