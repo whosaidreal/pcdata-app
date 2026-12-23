@@ -25,7 +25,7 @@
 
 <main class="kap yazi-sayfasi">
   <h1>PCData Gizlilik Politikası</h1>
-  <p class="tarih">Son güncelleme: 22 Aralık 2026 · <a href="#en">English</a></p>
+  <p class="tarih">Son güncelleme: 23 Aralık 2026 · <a href="#en">English</a></p>
 
   <p>PCData, bilgisayarınızın donanımını, sensörlerini ve disklerinin sağlığını gösteren bir Windows programıdır. Sizden
     hiçbir kişisel bilgi toplamaz.</p>
@@ -55,7 +55,8 @@
     <li><b>Disk sağlık geçmişi</b> (<code>gecmis</code> klasörü): her disk için sıcaklık, sağlık yüzdesi, yeniden atanan ve
       bekleyen kesimler, SSD ömrü, okunan ve yazılan veri, çalışma süresi. Dosyalar diskin modeli ve seri numarasıyla adlandırılır.
       Program açıkken saatte en fazla bir kayıt eklenir.</li>
-    <li><b>Görünüm teması</b> (<code>ayar.txt</code>).</li>
+    <li><b>Ayarlarınız</b> (<code>ayar.txt</code>): tema, yazı boyutu, pencerenin yeri ve boyutu, otomatik yenileme aralığı,
+      sayacın zemini, kapattığınız bilgi notları ve PawnIO sorusunun sorulduğu.</li>
   </ul>
   <p>Bu klasörü istediğiniz an silebilirsiniz; PCData yeniden açılınca boş bir geçmişle başlar.</p>
 
@@ -74,6 +75,11 @@
     sayaç kapanınca dinlemeyi bırakır. PawnIO'yu istediğiniz zaman Özet sayfasındaki anahtarla ya da Ayarlar › Uygulamalar'dan
     kaldırabilirsiniz.</p>
 
+  <h2>Klavye kısayolu</h2>
+  <p>Oyun sayacının kısayolu (<b>Ctrl+Shift+F10</b>), Windows kısayollarını kapatan oyunlarda da çalışsın diye PCData açık
+    olduğu sürece klavye olaylarını Windows'tan alır. Program yalnızca Ctrl, Shift ve F10'a bakar; diğer tuşları hemen atar.
+    Bastığınız hiçbir tuş kaydedilmez, saklanmaz veya gönderilmez.</p>
+
   <h2>Çocuklar</h2>
   <p>PCData hiç kimseden, çocuklar dahil, kişisel bilgi toplamaz.</p>
 
@@ -84,7 +90,7 @@
 
   <section id="en" lang="en">
     <h1>PCData Privacy Policy</h1>
-    <p class="tarih">Last updated: 22 December 2026</p>
+    <p class="tarih">Last updated: 23 December 2026</p>
 
     <p>PCData is a Windows program that shows your computer's hardware, sensors and drive health. It does not collect any
       personal information.</p>
@@ -110,7 +116,8 @@
       <li><b>Drive health history</b> (the <code>gecmis</code> folder): for each drive, its temperature, health percentage,
         reallocated and pending sectors, SSD life, data read and written, and power-on time. The files are named after the
         drive's model and serial number. At most one record an hour is added while PCData is open.</li>
-      <li><b>Appearance theme</b> (<code>ayar.txt</code>).</li>
+      <li><b>Your settings</b> (<code>ayar.txt</code>): theme, text size, window position and size, auto-refresh interval,
+        overlay background, dismissed notes and whether the PawnIO question has been asked.</li>
     </ul>
     <p>You can delete this folder at any time; PCData then starts with an empty history.</p>
 
@@ -127,6 +134,11 @@
       its read-only modules and releases them on exit. No hardware, BIOS or drive setting is ever modified. The optional
       FPS overlay reads Windows ETW events only, never injects DLLs or hooks games, and stops listening when it is turned
       off. PawnIO can be uninstalled at any time in Settings › Apps.</p>
+
+    <h2>Keyboard shortcut</h2>
+    <p>So that the overlay shortcut (<b>Ctrl+Shift+F10</b>) also works in games that disable Windows hotkeys, PCData receives
+      keyboard events from Windows while it is open. It only looks at Ctrl, Shift and F10 and discards every other key at
+      once. No key you press is recorded, stored or sent.</p>
 
     <h2>Children</h2>
     <p>PCData collects no personal information from anyone, including children.</p>
