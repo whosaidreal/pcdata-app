@@ -18,6 +18,7 @@
     <nav aria-label="Ana menü">
       <a class="genis" href="./#ozellikler">Özellikler</a>
       <a href="destek.html" aria-current="page">Destek</a>
+      <a class="dil" href="#en" lang="en">English</a>
       <a class="indir-kisa" href="indir.html">İndir</a>
     </nav>
   </div>
@@ -62,9 +63,10 @@
   <details>
     <summary>PCData internete bağlanıyor mu? İş yerinde kullanabilir miyim?</summary>
     <p>Kendiliğinden hiçbir yere bağlanmaz ve hiçbir bilgi göndermez; her şey Windows'un kendi kayıtlarından okunur.
-      Ağa bir şey gönderen yalnızca iki düğme var, ikisi de <b>Bağlantılar</b> sayfasında ve yalnızca sen basınca çalışır:
-      <b>IP'yi göster</b> internet IP'ni öğrenmek için tek bir istek atar; <b>Ağı tara</b> yalnızca modeminin içindeki
-      yerel ağı yoklar. Kurum (etki alanı) ağlarında tarama düğmesi hiç görünmez, IP düğmesi de önce uyarır.
+      Ağa bir şey gönderen düğmelerin hepsi <b>Bağlantılar</b> sayfasında ve yalnızca sen basınca çalışır:
+      <b>IP'yi göster</b> internet IP'ni öğrenmek için tek bir istek atar; <b>Tara</b> yalnızca modeminin içindeki
+      yerel ağı yoklar; <b>Ping at</b> ve <b>Tanımla</b> yalnızca seçtiğin aygıta sorar. Kurum (etki alanı) ağlarında
+      tarama düğmesi hiç görünmez, IP düğmesi de önce uyarır.
       Ayrıntılar <a href="gizlilik.html">Gizlilik</a> sayfasında.</p>
   </details>
   <details>
@@ -115,6 +117,12 @@
     <p><code>PCData.exe --rapor rapor.txt</code></p>
   </details>
   <details>
+    <summary>Dili nasıl değiştiririm?</summary>
+    <p>PCData, Windows'un dili Türkçeyse Türkçe, başka bir dildeyse İngilizce açılır. Değiştirmek için başlık çubuğundaki
+      <b>⋯</b> menüsünden <b>Dil / Language</b>'ı seç: Windows ile aynı, Türkçe ya da English. Hemen uygulanır ve
+      hatırlanır.</p>
+  </details>
+  <details>
     <summary>Görünüm temasını nasıl değiştiririm?</summary>
     <p>Başlık çubuğundaki <b>⋯</b> menüsünden <b>Görünüm teması</b>'nı seç: Gece Mavisi, Karbon Koyu ya da Açık Tema.
       Seçimin hatırlanır.</p>
@@ -132,12 +140,12 @@
   <section id="en" lang="en">
     <h1>Support</h1>
     <p>PCData is a hardware, sensor and disk-health monitor for Windows. It shows your processor, graphics card, memory,
-      motherboard and drives, with live temperatures and health, in one window. The interface is in Turkish.</p>
+      motherboard and drives, with live temperatures and health, in one window. The interface is in English and Turkish.</p>
 
     <div class="iletisim">
       <p><b>Questions, suggestions or bug reports:</b> <a href="mailto:whosaidreal@gmail.com">whosaidreal@gmail.com</a>.
         You can also post <a href="https://github.com/whosaidreal/pcdata-app/issues">on GitHub</a>. Attaching the report
-        from the Report page (<b>.txt olarak kaydet</b>) helps most; note that it includes your computer's name and your
+        from the Report page (<b>Save as .txt</b>) helps most; note that it includes your computer's name and your
         drives' serial numbers.</p>
     </div>
 
@@ -163,26 +171,31 @@
     </details>
     <details>
       <summary>Does PCData go online? Can I use it at work?</summary>
-      <p>It never connects anywhere on its own and sends no data; everything is read from Windows itself. Only two buttons on
+      <p>It never connects anywhere on its own and sends no data; everything is read from Windows itself. Only buttons on
         the <b>Connections</b> page send anything, and only when you press them: <b>Show IP</b> makes a single request to
-        learn your public IP, and <b>Scan network</b> probes only your local network. On company (domain) networks the scan
-        button is hidden and the IP button warns first. See <a href="gizlilik.html#en">Privacy</a>.</p>
+        learn your public IP, <b>Scan</b> probes only your local network, and <b>Ping</b> and <b>Identify</b> ask only the
+        device you selected. On company (domain) networks the scan button is hidden and the IP button warns first. See <a href="gizlilik.html#en">Privacy</a>.</p>
     </details>
     <details>
       <summary>CPU temperature, voltage or memory timings are missing</summary>
       <p>These need the Microsoft-signed, open-source <a href="https://pawnio.eu">PawnIO</a> driver. Its official
         installer is bundled inside PCData, which asks once on first start and installs it offline if you choose
-        <b>Kur</b> (no test mode, Secure Boot &amp; anticheat safe); <b>PawnIO'suz aç</b> opens PCData without it. Install
+        <b>Install</b> (no test mode, Secure Boot &amp; anticheat safe); <b>Open without PawnIO</b> opens PCData without it. Install
         or remove it later with one click on the <b>PawnIO</b> switch at the top right of the Summary page.
         CPU temperature is read on Intel and AMD Ryzen (Zen) processors; live memory timings and chipset temperature on
         Intel platforms.</p>
     </details>
     <details>
       <summary>How does the in-game FPS &amp; hardware overlay work?</summary>
-      <p>Click <b>Sayacı Aç</b> on the Summary page or press <b>Ctrl+Shift+F10</b> anywhere, and minimize PCData to the system
+      <p>Click <b>Start Overlay</b> on the Summary page or press <b>Ctrl+Shift+F10</b> anywhere, and minimize PCData to the system
         tray using the tray button in the title bar. FPS, 1% Low, 0.1% Low and frame time are captured via read-only
         Windows ETW events with zero DLL injection or hooking (compatible with Riot Vanguard and other anticheats; visible
         over Borderless Windowed and DX12/Vulkan Flip-Model games).</p>
+    </details>
+    <details>
+      <summary>How do I change the language?</summary>
+      <p>PCData opens in Turkish if Windows is in Turkish, and in English otherwise. To change it, open the <b>⋯</b> menu in
+        the title bar and choose <b>Dil / Language</b>. The change is immediate and is remembered.</p>
     </details>
     <details>
       <summary>Where is the disk history kept?</summary>

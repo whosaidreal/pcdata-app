@@ -19,7 +19,7 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { margin: 0; background: var(--zemin); color: var(--yazi); font: 17px/1.6 var(--govde);
        -webkit-text-size-adjust: 100%; }
@@ -44,7 +44,7 @@ p { margin: 0 0 12px; }
 .ust nav a:hover, .ust nav a[aria-current] { color: var(--yazi); background: var(--kart); }
 .ust nav a.indir-kisa { color: #06131c; background: var(--vurgu); font-weight: 650; }
 @media (max-width: 560px) { .ust nav .genis { display: none; } .ust nav a { padding: 8px 10px; } }
-@media (max-width: 420px) { .ust nav a:not(.indir-kisa) { display: none; } }
+@media (max-width: 420px) { .ust nav a:not(.indir-kisa):not(.dil) { display: none; } }
 
 /* düğmeler */
 .dugme { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 24px;
@@ -200,6 +200,7 @@ details > p:last-child, details > ul:last-child, details > ol:last-child { paddi
 .alt-bilgi .yasal { grid-column: 1 / -1; border-top: 1px solid var(--kenar); padding-top: 18px; font-size: 13.5px; }
 .ingilizce { border-top: 1px solid var(--kenar); padding: 36px 0; color: var(--soluk); font-size: 15.5px; }
 .ingilizce h2 { font-size: 22px; color: var(--yazi); margin-bottom: 8px; }
+.ingilizce img { max-width: min(100%, 860px); margin: 20px 0; border-radius: 12px; border: 1px solid var(--kenar); }
 
 /* PCData'ya özgü */
 .vitrin { padding-bottom: 0; }

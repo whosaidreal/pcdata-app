@@ -28,6 +28,7 @@
     <nav aria-label="Ana menü">
       <a class="genis" href="#ozellikler">Özellikler</a>
       <a href="destek.html">Destek</a>
+      <a class="dil" href="#en" lang="en">English</a>
       <a class="indir-kisa" href="indir.html">İndir</a>
     </nav>
   </div>
@@ -49,11 +50,12 @@
         <li>Tek dosya, program kurulmaz</li>
         <li>Kendiliğinden internete bağlanmaz</li>
         <li>Hile korumalarıyla uyumlu</li>
+        <li>Türkçe ve İngilizce</li>
       </ul>
     </div>
     <div class="vitrin">
       <img class="pc" src="img/pc-ozet.webp" width="1440" height="860" fetchpriority="high"
-           alt="PCData 2.2 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve oyun sayacı düğmesi">
+           alt="PCData 2.3 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve oyun sayacı düğmesi">
     </div>
   </div>
 </section>
@@ -62,7 +64,7 @@
   <div class="kap">
     <div class="bolum-baslik">
       <h2>Neler gösterir?</h2>
-      <p>Birkaç programa dağılmış bilgiler, sade Türkçeyle tek yerde.</p>
+      <p>Birkaç programa dağılmış bilgiler tek yerde, sade bir dille: Türkçe ya da İngilizce.</p>
       <div class="cizgi"></div>
     </div>
     <div class="izgara">
@@ -137,8 +139,8 @@
             olarak kaydet ya da kopyala; yardım isterken tek seferde her şeyi anlatır.</p></div>
       </article>
     </div>
-    <p class="dipnot"><b>Ayrıca:</b> başlık çubuğunda canlı sıcaklık hapları ve sistem tepsisine küçültme; herhangi bir
-      satıra tıklayınca değeri kopyalama; pencere açmadan rapor (<code>PCData.exe --rapor rapor.txt</code>).
+    <p class="dipnot"><b>Ayrıca:</b> Windows'un dilini izleyen Türkçe ve İngilizce arayüz (⋯ menüsünden değişir);
+      başlık çubuğunda canlı sıcaklık hapları ve sistem tepsisine küçültme; herhangi bir satıra tıklayınca değeri kopyalama; pencere açmadan rapor (<code>PCData.exe --rapor rapor.txt</code>).
       Kısayollar: <b>Ctrl+Shift+F10</b> oyun sayacı, <b>F5</b> yenile, <b>Ctrl+S</b> raporu kaydet.</p>
   </div>
 </section>
@@ -223,17 +225,21 @@
   <a class="dugme" href="indir.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>İndirme sayfasına git</a>
 </section>
 
-<section class="ingilizce" lang="en">
+<section class="ingilizce" id="en" lang="en">
   <div class="kap">
     <h2>In English</h2>
-    <p>PCData is a free hardware, sensor and disk-health monitor for Windows. It shows your processor, graphics card,
-      memory (including real DRAM die &amp; X-Ray chip map), interactive motherboard, PCIe expansion cards (sound, network,
-      USB), a connection map of everything plugged into the PC (the real rear panel with cables to USB devices, hubs,
-      USB-Ethernet sensors, the modem, monitors and headphones), and drives (with spinning transparent HDD &amp; Turkish-explained S.M.A.R.T.) in one compact window — plus a
-      non-injecting, anticheat-safe <b>Ctrl+Shift+F10</b> in-game FPS / 1% Low / 0.1% Low &amp; hardware OSD overlay powered by
-      Windows ETW. It is a single portable file with the official Microsoft-signed <a href="https://pawnio.eu">PawnIO</a>
-      driver bundled inside for zero-setup offline sensor readings, no internet traffic unless you press <i>Show IP</i> or <i>Scan</i>, and zero setting changes.
-      The interface is in Turkish.</p>
+    <p>PCData is a free hardware, sensor and drive-health monitor for Windows, in <b>English and Turkish</b>. It follows
+      your Windows language, and you can switch it in the ⋯ menu.</p>
+    <p>It shows your processor, graphics card, memory (down to the DRAM chips), motherboard, PCIe cards and drives in one
+      window. The connection map draws the back of your computer with a cable from each port to what is plugged into it: USB
+      devices and hubs, USB-Ethernet sensors, the modem, monitors and headphones. The S.M.A.R.T. table explains every row
+      in plain words. In games, <b>Ctrl+Shift+F10</b> opens an overlay with FPS, 1% Low, 0.1% Low and hardware values; it
+      only reads Windows ETW events and injects nothing into the game.</p>
+    <p>It is a single portable file. The official Microsoft-signed <a href="https://pawnio.eu">PawnIO</a> driver is bundled
+      inside and optional; it is needed for CPU temperature and similar sensors. PCData never goes online by itself and
+      changes none of your settings.</p>
+    <img src="img/pc-summary-en.webp" width="1440" height="860" loading="lazy" decoding="async"
+         alt="The Summary page of PCData in English: live processor and graphics card charts with temperatures, memory use, motherboard and the health rings of four drives">
     <p><a href="indir.html">Download</a> · <a href="destek.html#en">Support</a> · <a href="gizlilik.html#en">Privacy policy</a></p>
   </div>
 </section>

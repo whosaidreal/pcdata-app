@@ -49,6 +49,7 @@ kişisel bilgisayarınızı korudu" derse **Ek bilgi › Yine de çalıştır**.
   açık uyarı.
 - **Rapor:** bütün bilgisayarın 88 sütunluk donanım ve sağlık raporu; bulunan sorunlar ve çözüm önerileri. `.txt` olarak
   kaydet, panoya kopyala ya da pencere açmadan al: `PCData.exe --rapor rapor.txt`
+- **Dil:** Türkçe ve İngilizce; Windows'un dilini izler, ⋯ menüsünden değişir.
 - **Görünüm:** Gece Mavisi, Karbon Koyu ve Açık Tema.
 
 <p align="center">
@@ -79,12 +80,17 @@ PawnIO.Modules (LGPL-2.1) ile okunur. Lisansları: [THIRD_PARTY_NOTICES.txt](THI
 ---
 
 **English.** This repository hosts the public pages and the Windows releases of PCData; the source code is not here.
-PCData is a free hardware, sensor and disk-health monitor for Windows. It shows your processor, graphics card (with live
-spinning fans &amp; PCB X-Ray), memory (with real DRAM die &amp; X-Ray chip view), interactive motherboard, PCIe expansion
-cards (sound, network, USB), and drives (with spinning transparent HDD &amp; Turkish-explained S.M.A.R.T.) in one window —
-plus a non-injecting, anticheat-safe **Ctrl+Shift+F10** in-game FPS / 1% Low / 0.1% Low &amp; hardware OSD overlay using Windows ETW.
-It is a single portable file with the official Microsoft-signed [PawnIO](https://pawnio.eu) driver bundled inside for
-zero-setup offline sensor readings, no internet connection, and no data collection. The interface is in Turkish.
+PCData is a free hardware, sensor and drive-health monitor for Windows, in **English and Turkish**: it follows your
+Windows language, and you can switch it in the ⋯ menu.
+
+<p align="center"><img src="img/pc-summary-en.webp" width="860" alt="The Summary page of PCData in English: live processor and graphics card charts, memory use, motherboard and the health rings of four drives"></p>
+
+It shows your processor, graphics card, memory (down to the DRAM chips), motherboard, PCIe cards and drives in one window,
+with a map of everything plugged into the computer and a S.M.A.R.T. table that explains every row in plain words. In games,
+**Ctrl+Shift+F10** opens an overlay with FPS, 1% Low, 0.1% Low and hardware values; it only reads Windows ETW events and
+injects nothing into the game. It is a single portable file. The official Microsoft-signed [PawnIO](https://pawnio.eu)
+driver is bundled inside and optional; it is needed for CPU temperature and similar sensors. PCData never goes online by
+itself and collects no data.
 [Download](https://whosaidreal.github.io/pcdata-app/indir.html) ·
 [Support](https://whosaidreal.github.io/pcdata-app/destek.html#en) ·
 [Privacy](https://whosaidreal.github.io/pcdata-app/gizlilik.html#en). The file is not code-signed, so Windows may warn on

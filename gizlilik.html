@@ -18,6 +18,7 @@
     <nav aria-label="Ana menü">
       <a class="genis" href="./#ozellikler">Özellikler</a>
       <a href="destek.html">Destek</a>
+      <a class="dil" href="#en" lang="en">English</a>
       <a class="indir-kisa" href="indir.html">İndir</a>
     </nav>
   </div>
@@ -55,7 +56,7 @@
     <li><b>Disk sağlık geçmişi</b> (<code>gecmis</code> klasörü): her disk için sıcaklık, sağlık yüzdesi, yeniden atanan ve
       bekleyen kesimler, SSD ömrü, okunan ve yazılan veri, çalışma süresi. Dosyalar diskin modeli ve seri numarasıyla adlandırılır.
       Program açıkken saatte en fazla bir kayıt eklenir.</li>
-    <li><b>Ayarlarınız</b> (<code>ayar.txt</code>): tema, yazı boyutu, pencerenin yeri ve boyutu, otomatik yenileme aralığı,
+    <li><b>Ayarlarınız</b> (<code>ayar.txt</code>): tema, dil, yazı boyutu, pencerenin yeri ve boyutu, otomatik yenileme aralığı,
       sayacın zemini, kapattığınız bilgi notları ve PawnIO sorusunun sorulduğu.</li>
   </ul>
   <p>Bu klasörü istediğiniz an silebilirsiniz; PCData yeniden açılınca boş bir geçmişle başlar.</p>
@@ -116,7 +117,7 @@
       <li><b>Drive health history</b> (the <code>gecmis</code> folder): for each drive, its temperature, health percentage,
         reallocated and pending sectors, SSD life, data read and written, and power-on time. The files are named after the
         drive's model and serial number. At most one record an hour is added while PCData is open.</li>
-      <li><b>Your settings</b> (<code>ayar.txt</code>): theme, text size, window position and size, auto-refresh interval,
+      <li><b>Your settings</b> (<code>ayar.txt</code>): theme, language, text size, window position and size, auto-refresh interval,
         overlay background, dismissed notes and whether the PawnIO question has been asked.</li>
     </ul>
     <p>You can delete this folder at any time; PCData then starts with an empty history.</p>
@@ -129,7 +130,7 @@
     <h2>Driver, FPS overlay and administrator rights</h2>
     <p>Values such as CPU temperature and live memory timings are read through the Microsoft-signed, open-source
       <b>PawnIO</b> driver. PCData carries the unmodified official PawnIO installer; if PawnIO is missing it asks once on
-      first start and installs it only if you choose "Kur" ("PawnIO'suz aç" installs nothing and opens PCData without temperatures). It never installs
+      first start and installs it only if you choose "Install" ("Open without PawnIO" installs nothing and opens PCData without temperatures). It never installs
       anything on its own. When opened with administrator rights it loads
       its read-only modules and releases them on exit. No hardware, BIOS or drive setting is ever modified. The optional
       FPS overlay reads Windows ETW events only, never injects DLLs or hooks games, and stops listening when it is turned
