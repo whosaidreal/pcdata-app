@@ -35,8 +35,10 @@ kişisel bilgisayarınızı korudu" derse **Ek bilgi › Yine de çalıştır**.
   (PL1/PL2), önbellekler ve komut setleri.
 - **Ekran kartı:** canlı hızında dönen fanlı 2/3 fanlı ekran kartı görseli ve **PCB (X-Ray)** VRAM çip görünümü;
   NVIDIA kartlarda sıcaklık, saat hızları, güç ve sınırı, fan, P-State, kısıtlama nedeni ve canlı PCIe bağlantısı.
-- **Bellek:** fiziksel RAM çubuğu ve **X-Ray DRAM çip haritası** (Samsung C-Die, B-Die, SK hynix, Micron, 8 × 1 GB vb.),
-  anakart yuva şeması, JEDEC/XMP profilleri, canlı zamanlamalar (CL, tRCD, tRP, tRAS…). Platform sınırını tanır.
+- **Bellek:** seçtiğin RAM çubuğunun **model kodu** etiketteki gibi; Corsair, G.Skill, Kingston ve Crucial kodları parça
+  parça açıklanır, tek tıkla kopyalanır ya da karekodla telefona geçer. Fiziksel RAM çubuğu ve **X-Ray DRAM çip haritası**
+  (Samsung C-Die, B-Die, SK hynix, Micron, 8 × 1 GB vb.), anakart yuva şeması, JEDEC/XMP profilleri, canlı zamanlamalar
+  (CL, tRCD, tRP, tRAS…). Platform sınırını tanır.
 - **Depolama:** şeffaf kapaklı ve gerçek devir hızıyla (5.400 / 7.200 RPM) orantılı dönen HDD, NVMe ve SATA SSD vitrini;
   bölüm doluluk çubuğu; varsayılan **ONLUK** ve her satırı sade Türkçeyle açıklayan S.M.A.R.T. tablosu (CrystalDiskInfo
   kuralları).
@@ -86,7 +88,8 @@ Windows language, and you can switch it in the ⋯ menu.
 <p align="center"><img src="img/pc-summary-en.webp" width="860" alt="The Summary page of PCData in English: live processor and graphics card charts, memory use, motherboard and the health rings of four drives"></p>
 
 It shows your processor, graphics card, memory (down to the DRAM chips), motherboard, PCIe cards and drives in one window,
-with a map of everything plugged into the computer and a S.M.A.R.T. table that explains every row in plain words. In games,
+with a map of everything plugged into the computer and a S.M.A.R.T. table that explains every row in plain words. Pick a
+memory stick to see its part number explained piece by piece, copy it with a click or scan it with your phone. In games,
 **Ctrl+Shift+F10** opens an overlay with FPS, 1% Low, 0.1% Low and hardware values; it only reads Windows ETW events and
 injects nothing into the game. It is a single portable file. The official Microsoft-signed [PawnIO](https://pawnio.eu)
 driver is bundled inside and optional; it is needed for CPU temperature and similar sensors. PCData never goes online by

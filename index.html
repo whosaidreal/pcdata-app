@@ -55,7 +55,7 @@
     </div>
     <div class="vitrin">
       <img class="pc" src="img/pc-ozet.webp" width="1440" height="860" fetchpriority="high"
-           alt="PCData 2.3 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve oyun sayacı düğmesi">
+           alt="PCData 2.4 Özet sayfası: işlemci ve ekran kartının canlı grafikleri ve sıcaklıkları, bellek doluluğu, anakart, dört diskin sağlık halkaları ve oyun sayacı düğmesi">
     </div>
   </div>
 </section>
@@ -99,10 +99,11 @@
       </article>
       <article class="kart">
         <img src="img/kart-bellek.webp" width="900" height="675" loading="lazy" decoding="async"
-             alt="Bellek sayfası: Corsair Vengeance LPX X-Ray görünümü, 8 adet 1 GB Samsung C-Die çipi ve canlı bellek zamanlamaları">
-        <div class="metin"><span class="tur">Bellek</span><h3>Gerçek çip haritası &amp; XMP</h3>
-          <p>Her modülün fiziksel görünümünü ve içindeki DRAM çiplerini (Samsung C-Die, B-Die, SK hynix, Micron) çizer.
-            Canlı zamanlamaları okur; platform sınırını bilir, yersiz XMP uyarısı vermez.</p></div>
+             alt="Bellek sayfası: seçili Corsair çubuğunun etiketinde parça parça açıklanan CMK16GX4M2B3200C16 model kodu, karekod, kopyalama düğmeleri, çubuğun bilgileri ve altta DRAM çipleri">
+        <div class="metin"><span class="tur">Bellek · yeni</span><h3>Model kodu, parça parça</h3>
+          <p>Bir RAM çubuğuna tıkla, model kodu etiketteki gibi çıksın. Corsair, G.Skill, Kingston ve Crucial kodlarının
+            anlamı da yazar. Tıklayıp kopyala ya da karekodu telefonunla okut. DRAM çipleri, XMP profili ve canlı
+            zamanlamalar da burada.</p></div>
       </article>
       <article class="kart">
         <img src="img/kart-disk.webp" width="900" height="675" loading="lazy" decoding="async"
@@ -140,8 +141,8 @@
       </article>
     </div>
     <p class="dipnot"><b>Ayrıca:</b> Windows'un dilini izleyen Türkçe ve İngilizce arayüz (⋯ menüsünden değişir);
-      başlık çubuğunda canlı sıcaklık hapları ve sistem tepsisine küçültme; herhangi bir satıra tıklayınca değeri kopyalama; pencere açmadan rapor (<code>PCData.exe --rapor rapor.txt</code>).
-      Kısayollar: <b>Ctrl+Shift+F10</b> oyun sayacı, <b>F5</b> yenile, <b>Ctrl+S</b> raporu kaydet.</p>
+      başlık çubuğunda canlı sıcaklık hapları ve sistem tepsisine küçültme; bir bilgiye tıklayınca kopyalama, donanım sayfalarında sağ tık menüsü; pencere açmadan rapor (<code>PCData.exe --rapor rapor.txt</code>).
+      Kısayollar: <b>Ctrl+Shift+F10</b> oyun sayacı, <b>F5</b> yenile, <b>Ctrl+S</b> raporu kaydet, Bellek sayfasında <b>Ctrl+C</b> seçili çubuğu kopyala.</p>
   </div>
 </section>
 
@@ -231,7 +232,8 @@
     <p>PCData is a free hardware, sensor and drive-health monitor for Windows, in <b>English and Turkish</b>. It follows
       your Windows language, and you can switch it in the ⋯ menu.</p>
     <p>It shows your processor, graphics card, memory (down to the DRAM chips), motherboard, PCIe cards and drives in one
-      window. The connection map draws the back of your computer with a cable from each port to what is plugged into it: USB
+      window. Pick a memory stick to see its part number explained piece by piece (Corsair, G.Skill, Kingston and Crucial):
+      click to copy it, or scan the QR code with your phone. The connection map draws the back of your computer with a cable from each port to what is plugged into it: USB
       devices and hubs, USB-Ethernet sensors, the modem, monitors and headphones. The S.M.A.R.T. table explains every row
       in plain words. In games, <b>Ctrl+Shift+F10</b> opens an overlay with FPS, 1% Low, 0.1% Low and hardware values; it
       only reads Windows ETW events and injects nothing into the game.</p>
