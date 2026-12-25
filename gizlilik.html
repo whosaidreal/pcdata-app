@@ -26,7 +26,7 @@
 
 <main class="kap yazi-sayfasi">
   <h1>PCData Gizlilik Politikası</h1>
-  <p class="tarih">Son güncelleme: 23 Aralık 2026 · <a href="#en">English</a></p>
+  <p class="tarih">Son güncelleme: 25 Aralık 2026 · <a href="#en">English</a></p>
 
   <p>PCData, bilgisayarınızın donanımını, sensörlerini ve disklerinin sağlığını gösteren bir Windows programıdır. Sizden
     hiçbir kişisel bilgi toplamaz.</p>
@@ -41,14 +41,14 @@
       <code>checkip.amazonaws.com</code> adresine) tek bir istek gönderilir. Bu hizmet, ziyaret ettiğiniz her site gibi IP
       adresinizi görür; PCData ona başka hiçbir bilgi göndermez.</li>
     <li><b>Tara:</b> yalnızca seçtiğiniz bağlantının yerel ağındaki (ör. modeminizin içindeki) adreslere kısa bir soru
-      gönderir; yanıt veren aygıtlara adlarını ve modellerini sorar (NetBIOS, mDNS, SNMP). İnternete hiçbir şey gitmez.
+      gönderir; yanıt veren aygıtlara adlarını, türlerini ve modellerini sorar (NetBIOS, mDNS, SNMP). İnternete hiçbir şey gitmez.
       Kurum (etki alanı) ağında ve iş yerinin ana ağında bu düğme kapalıdır.</li>
-    <li><b>Ping at</b> ve <b>Tanımla:</b> yalnızca seçtiğiniz tek aygıta yankı isteği ya da ad / model sorusu gönderir.</li>
+    <li><b>Ping at</b> ve <b>Tanımla:</b> yalnızca seçtiğiniz tek aygıta yankı isteği ya da ad / tür / model sorusu gönderir.</li>
     <li><b>Tarayıcıda aç:</b> aygıtın adresini varsayılan tarayıcınızda açar; bağlantıyı tarayıcınız kurar.</li>
   </ul>
   <p>Aygıt üreticileri, programın içindeki IEEE MAC adresi listesinden bulunur; bunun için de internete bağlanılmaz.</p>
   <p>Bağlantılar sayfasındaki diğer bilgiler (USB ve Bluetooth aygıtları, ekranlar, ağ bağdaştırıcıları, yerel ağda
-    görülen aygıtlar) Windows'un kendi kayıtlarından okunur ve bilgisayarınızdan çıkmaz.</p>
+    görülen aygıtlar, kurulu yazıcıların adları ve adresleri) Windows'un kendi kayıtlarından okunur ve bilgisayarınızdan çıkmaz.</p>
 
   <h2>Bilgisayarınızda saklananlar</h2>
   <p>Yalnızca sizin bilgisayarınızda, Windows kullanıcı hesabınıza ait <code>%LOCALAPPDATA%\PCData</code> klasöründe:</p>
@@ -56,7 +56,7 @@
     <li><b>Disk sağlık geçmişi</b> (<code>gecmis</code> klasörü): her disk için sıcaklık, sağlık yüzdesi, yeniden atanan ve
       bekleyen kesimler, SSD ömrü, okunan ve yazılan veri, çalışma süresi. Dosyalar diskin modeli ve seri numarasıyla adlandırılır.
       Program açıkken saatte en fazla bir kayıt eklenir.</li>
-    <li><b>Ayarlarınız</b> (<code>ayar.txt</code>): tema, dil, yazı boyutu, pencerenin yeri ve boyutu, otomatik yenileme aralığı,
+    <li><b>Ayarlarınız</b> (<code>ayar.txt</code>): tema, dil, yazı boyutu, seçtiğiniz bilgisayar türü, pencerenin yeri ve boyutu, otomatik yenileme aralığı,
       sayacın zemini, kapattığınız bilgi notları ve PawnIO sorusunun sorulduğu.</li>
   </ul>
   <p>Bu klasörü istediğiniz an silebilirsiniz; PCData yeniden açılınca boş bir geçmişle başlar.</p>
@@ -91,7 +91,7 @@
 
   <section id="en" lang="en">
     <h1>PCData Privacy Policy</h1>
-    <p class="tarih">Last updated: 23 December 2026</p>
+    <p class="tarih">Last updated: 25 December 2026</p>
 
     <p>PCData is a Windows program that shows your computer's hardware, sensors and drive health. It does not collect any
       personal information.</p>
@@ -104,12 +104,14 @@
       <li><b>Show IP</b> sends a single request to <code>api.ipify.org</code> (or <code>checkip.amazonaws.com</code> if that
         fails) to learn your public IP address. Like any website, the service sees your IP address; PCData sends it nothing else.</li>
       <li><b>Scan</b> sends a short query only to addresses on the local network of the connection you pick and asks the
-        devices that answer for their names and models (NetBIOS, mDNS, SNMP). Nothing goes to the internet. It is disabled
+        devices that answer for their names, types and models (NetBIOS, mDNS, SNMP). Nothing goes to the internet. It is disabled
         on company (domain) networks and on the main network of a domain-joined PC.</li>
-      <li><b>Ping</b> and <b>Identify</b> send an echo request or a name/model query to the one device you selected.</li>
+      <li><b>Ping</b> and <b>Identify</b> send an echo request or a name / type / model query to the one device you selected.</li>
       <li><b>Open in browser</b> opens the device's address in your default browser.</li>
     </ul>
     <p>Device makers are looked up in the IEEE MAC address list bundled inside the app; no internet connection is used for that.</p>
+    <p>Everything else on the Connections page (USB and Bluetooth devices, displays, network adapters, devices seen on the
+      local network, the names and addresses of installed printers) is read from Windows itself and stays on your computer.</p>
 
     <h2>What stays on your computer</h2>
     <p>Only on your computer, in the <code>%LOCALAPPDATA%\PCData</code> folder of your Windows user account:</p>
@@ -117,7 +119,7 @@
       <li><b>Drive health history</b> (the <code>gecmis</code> folder): for each drive, its temperature, health percentage,
         reallocated and pending sectors, SSD life, data read and written, and power-on time. The files are named after the
         drive's model and serial number. At most one record an hour is added while PCData is open.</li>
-      <li><b>Your settings</b> (<code>ayar.txt</code>): theme, language, text size, window position and size, auto-refresh interval,
+      <li><b>Your settings</b> (<code>ayar.txt</code>): theme, language, text size, the computer type you picked, window position and size, auto-refresh interval,
         overlay background, dismissed notes and whether the PawnIO question has been asked.</li>
     </ul>
     <p>You can delete this folder at any time; PCData then starts with an empty history.</p>
