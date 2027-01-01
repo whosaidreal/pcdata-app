@@ -75,6 +75,8 @@
     içi FPS sayacı hiçbir oyuna DLL enjekte etmez; yalnızca Windows'un yerleşik ETW olaylarını salt okunur dinler ve
     sayaç kapanınca dinlemeyi bırakır. PawnIO'yu istediğiniz zaman Özet sayfasındaki anahtarla ya da Ayarlar › Uygulamalar'dan
     kaldırabilirsiniz.</p>
+  <p><b>Microsoft Store sürümü</b> yönetici izni istemez; içinde PawnIO ya da başka bir sürücü yoktur. Yukarıdaki değerleri
+    okumaz, oyun sayacı da kare hızını göstermez.</p>
 
   <h2>Klavye kısayolu</h2>
   <p>Oyun sayacının kısayolu (<b>Ctrl+Shift+F10</b>), Windows kısayollarını kapatan oyunlarda da çalışsın diye PCData açık
@@ -137,6 +139,8 @@
       its read-only modules and releases them on exit. No hardware, BIOS or drive setting is ever modified. The optional
       FPS overlay reads Windows ETW events only, never injects DLLs or hooks games, and stops listening when it is turned
       off. PawnIO can be uninstalled at any time in Settings › Apps.</p>
+    <p>The <b>Microsoft Store edition</b> never asks for administrator rights and contains no PawnIO or other driver. It does
+      not read the values above, and its overlay does not show the frame rate.</p>
 
     <h2>Keyboard shortcut</h2>
     <p>So that the overlay shortcut (<b>Ctrl+Shift+F10</b>) also works in games that disable Windows hotkeys, PCData receives
