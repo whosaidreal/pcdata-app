@@ -30,7 +30,7 @@ kişisel bilgisayarınızı korudu" derse **Ek bilgi › Yine de çalıştır**.
   modem ve internet, monitör, kulaklık. Ağdaki yazıcı, fotokopi makinesi, NAS, telefon ve TV kendi görünüşüyle çıkar.
   Aygıta tıklayınca resmi ve bütün kodları (VID/PID, seri no, sürücü, IP/MAC, COM portu) açılır; yerel ağ, ping,
   tanıma ve tek tıkla `ipconfig /all`. Kendiliğinden internete bağlanmaz.
-- **Anakart (yeni):** kart gerçek ölçülerle ve kendi boyuna göre çizilir: tam boy, Mini-ITX ya da dizüstü. Soketinde kendi
+- **Anakart:** kart gerçek ölçülerle ve kendi boyuna göre çizilir: tam boy, Mini-ITX ya da dizüstü. Soketinde kendi
   işlemcin, yuvalarında taktığın bellekler, M.2 ve SATA diskler, PCIe yuvaları, yonga seti ve Super I/O; bileşenlere
   tıklayarak ilgili sayfaya geçiş.
 - **İşlemci:** çekirdek sıcaklıkları ve hızları ısı haritasında, iş parçacığı başına yük, voltaj, güç, Turbo sınırları
@@ -41,7 +41,8 @@ kişisel bilgisayarınızı korudu" derse **Ek bilgi › Yine de çalıştır**.
   de). Seçtiğin çubuğun **model kodu** etiketteki gibi; Corsair, G.Skill, Kingston ve Crucial kodları parça
   parça açıklanır, tek tıkla kopyalanır ya da karekodla telefona geçer. Fiziksel RAM çubuğu ve **X-Ray DRAM çip haritası**
   (Samsung C-Die, B-Die, SK hynix, Micron, 8 × 1 GB vb.), anakart yuva şeması, JEDEC/XMP profilleri, canlı zamanlamalar
-  (CL, tRCD, tRP, tRAS…). Platform sınırını tanır.
+  (CL, tRCD, tRP, tRAS…). 10. nesil Intel Core işlemcilerde (masaüstü ve H serisi, DDR4) **ikincil zamanlamalar** da: tRRD,
+  tFAW, tWR, tWTR, okuma/yazma geçişleri ve yenileme yükü; iki kanal ayrı ayrı. Platform sınırını tanır.
 - **Depolama:** şeffaf kapaklı ve gerçek devir hızıyla (5.400 / 7.200 RPM) orantılı dönen HDD, NVMe ve SATA SSD vitrini;
   bölüm doluluk çubuğu; varsayılan **ONLUK** ve her satırı sade Türkçeyle açıklayan S.M.A.R.T. tablosu (CrystalDiskInfo
   kuralları).
@@ -95,7 +96,9 @@ It shows your processor, graphics card, memory (down to the DRAM chips), motherb
 with a map of everything plugged into the computer and a S.M.A.R.T. table that explains every row in plain words. The
 motherboard is drawn to scale with your own processor and memory sticks, and desktops, compact cases, mini PCs and laptops
 each get their own drawing, as do printers, NAS boxes and phones on the network. Pick a memory stick to see its part number
-explained piece by piece, copy it with a click or scan it with your phone. In games,
+explained piece by piece, copy it with a click or scan it with your phone. Live memory timings are shown too; on
+10th-generation Intel Core (desktop and H series, DDR4) that includes the secondary ones (tRRD, tFAW, tWR, tWTR…), channel by
+channel. In games,
 **Ctrl+Shift+F10** opens an overlay with FPS, 1% Low, 0.1% Low and hardware values; it only reads Windows ETW events and
 injects nothing into the game. It is a single portable file. The official Microsoft-signed [PawnIO](https://pawnio.eu)
 driver is bundled inside and optional; it is needed for CPU temperature and similar sensors. PCData never goes online by
